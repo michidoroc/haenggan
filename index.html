@@ -152,6 +152,54 @@ footer{justify-content:center;align-items:flex-start;flex-direction:column;paddi
  .line{font-size:8.4vw}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* 원문 */
+dialog.reading{width:min(94vw,912px);padding-inline:clamp(22px,6.3vw,90px);padding-bottom:clamp(38px,5vw,75px);max-height:94svh;scrollbar-color:var(--rule) transparent}
+.reading .dhead{height:62px;border-bottom:1px solid var(--rule);margin-bottom:clamp(28px,4vw,48px)}
+.reading #worktitle{font-size:clamp(1.95rem,3.3vw,3.3rem);line-height:1.21;letter-spacing:-.061em;margin:13px 0 21px}
+#article{font:400 clamp(1.065rem,1.32vw,1.2rem)/1.91 -apple-system,BlinkMacSystemFont,"Pretendard","Apple SD Gothic Neo","Malgun Gothic","Noto Sans CJK KR",sans-serif;letter-spacing:-.018em;text-wrap:pretty;color:#e5e6df;margin-block:clamp(38px,5vw,60px)}
+#article .part,#article figcaption{white-space:pre-line}
+#article .part+.part{margin-top:1.15em}
+#article .space{height:.45em}
+#article .space+.part,#article .part+.space{margin-top:.6em}
+#article strong{font-weight:760;color:#fff}
+#article h3,#article h4,#article h5{letter-spacing:-.045em;line-height:1.43;word-break:keep-all;margin-block:1.9em .9em;color:var(--ink)}
+#article h3{font-size:1.55em}#article h4{font-size:1.27em}#article h5{font-size:1.1em}
+#article blockquote,#article aside{border-left:2px solid var(--acid);padding:0 0 0 clamp(14px,2.3vw,29px);margin-left:1px;color:#d8ddcf}
+#article blockquote+blockquote{margin-top:.3em}
+#article ul,#article ol{padding-left:1.45em}
+#article li+li{margin-top:.42em!important}
+#article li::marker{color:var(--acid)}
+#article figure{margin:2em auto;break-inside:avoid}
+#article .photo{display:block;width:fit-content;max-width:100%;margin:auto;cursor:zoom-in}
+#article img{display:block;max-width:100%;height:auto;max-height:86svh;object-fit:contain}
+#article figcaption{margin:12px auto 0;color:#b4bcaf;line-height:1.68;font-size:.84em;max-width:62ch;letter-spacing:-.012em;text-align:center}
+#article .unavailable{display:block;padding:1.5em;border:1px solid var(--rule);font-size:.9em;color:var(--dim)}
+#article hr{height:1px;border:0;background:var(--rule);margin:2.25em 0}
+#article .columns{display:flex;gap:1.1em;align-items:flex-start}
+#article .column{flex-basis:0;min-width:0;margin-top:0!important}
+#article .column figure{margin-top:0}
+#article .part:first-child{margin-top:0}
+#article .ink-red{color:#ff978e}#article .ink-green{color:#b8e998}#article .ink-blue{color:#96caff}#article .ink-yellow,#article .ink-orange{color:#f2c174}#article .ink-gray{color:#afb7ac}#article .ink-pink,#article .ink-purple{color:#e2abf8}
+#article code{font: .91em DM,monospace;background:#242623;padding:.1em .2em}
+#check .sheethead{margin-bottom:25px}
+#checkSummary{font-size:clamp(1.25rem,2.6vw,2.15rem);letter-spacing:-.04em;margin-block:34px}
+#check .times{display:flex;flex-wrap:wrap;gap:14px 65px;margin-block:10px 24px;font-size:.93rem;color:var(--dim)}
+#check time{display:block;margin-top:5px;color:var(--ink);font:inherit;font-variant-numeric:tabular-nums}
+#monitorNote{font-size:.94rem;color:var(--dim);margin:12px 0 38px}
+#refresh{color:var(--acid);padding:12px 0 12px 15px}
+#refresh:disabled{color:var(--dim)}
+.checkRow{display:grid;grid-template-columns:1fr auto auto;gap:15px;width:100%;border-top:1px solid var(--rule);align-items:center;text-align:left;font-size:1.18rem;padding:22px 0}
+.checkRow span:nth-child(2){font-size:.92rem;color:var(--dim)}
+@media(max-width:620px){
+ dialog.reading{width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;border-inline-width:0;padding:0 22px 42px}
+ .reading .dhead{height:55px}
+ #article .columns{display:block}
+ #article .column figure{margin:1em auto}
+ #article{font-size:1.045rem;line-height:1.88}
+ .checkRow{grid-template-columns:1fr auto;gap:9px}
+ .checkRow span:nth-child(2){grid-area:2/1}.checkRow span.dot{grid-area:1/2/3/3}
+}
 </style>
 </head>
 <body>
@@ -211,12 +259,19 @@ footer{justify-content:center;align-items:flex-start;flex-direction:column;paddi
   <div class="sheethead"><h1>연결 링크</h1><a href="#about" class="tonext">소개</a></div>
   <div id="destinations"></div>
 </section>
+<section class="sheet" id="check" hidden aria-label="발행 확인">
+  <div class="sheethead"><h1>발행 확인</h1><button id="refresh">다시 확인 ↻</button></div>
+  <p id="checkSummary"></p>
+  <div class="times"><div>최근 발행 · 한국 시간<time id="editionTime"></time></div><div>마지막 확인 · 한국 시간<time id="checkTime"></time></div></div>
+  <p id="monitorNote" role="status">30초마다 공개 사이트의 변경을 확인합니다.</p>
+  <div id="checkList"></div>
+</section>
 </main>
 <dialog id="detail" aria-labelledby="worktitle">
   <div class="dhead"><span class="latin">OH YOUNGJIN</span><button id="close" aria-label="닫기"><span class="cross"></span></button></div>
   <div class="dbody">
     <div id="meta"></div><h2 id="worktitle"></h2><p id="org"></p>
-    <p id="desc"></p><p id="more"></p><div id="tags"></div>
+    <p id="desc"></p><p id="more"></p><article id="article" aria-labelledby="worktitle" hidden></article><div id="tags"></div>
     <div class="extlinks"><a id="outside" target="_blank" rel="noreferrer">관련 자료 열기</a><a id="publicNote" target="_blank" rel="noreferrer" hidden>노션에서 읽기</a><button id="copy">주소 복사</button></div>
     <div id="related"></div>
   </div>
@@ -226,7 +281,19 @@ footer{justify-content:center;align-items:flex-start;flex-direction:column;paddi
 <script>'use strict';
  (async function(){
  try{
- const r=await fetch('./published.json',{cache:'no-store',credentials:'omit'});
+ const opts={cache:'no-store',credentials:'omit'};
+ const dataTag=document.getElementById('works');
+ let stamp='';
+ try{
+   const response=await fetch('./edition.json?v='+Date.now(),opts);
+   if(response.ok){
+    const e=await response.json();
+    if(/^[a-f0-9]{40}$/.test(e.version)){
+     dataTag.dataset.version=e.version;dataTag.dataset.updated=e.updated;stamp='?v='+e.version;
+    }
+   }
+ }catch{}
+ const r=await fetch('./published.json'+stamp,opts);
  if(!r.ok)throw Error();
  const items=await r.json();
  if(!Array.isArray(items))throw Error();
@@ -239,7 +306,7 @@ footer{justify-content:center;align-items:flex-start;flex-direction:column;paddi
  'use strict';
 (() => {
 const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];
-const records=JSON.parse($('#works').textContent), data=records.filter(r=>!r.page), modes=['home','index','about','links'];
+const records=JSON.parse($('#works').textContent), data=records.filter(r=>!r.page), modes=['home','index','about','links','check'];
 const span=(t,c='')=>{const s=document.createElement('span');s.textContent=t;s.className=c;return s};
 const button=(c,cb)=>{let b=document.createElement('button');b.type='button';b.className=c;b.onclick=cb;return b};
 const uniq=a=>[...new Set(a.filter(Boolean))];
@@ -263,7 +330,91 @@ function workLink(w,compact=false){
   const b=button(compact?'mini':'row',()=>showWork(w));
   b.append(yearTag(w),span(w.title));if(!compact)b.append(span(w.org,'by'),span(w.type,'field'));return b
 }
+const node=(tag,cls='',value)=>{const el=document.createElement(tag);el.className=cls;if(value!==undefined)el.textContent=value;return el};
+const plainRuns=runs=>(runs||[]).map(run=>typeof run==='string'?run:run.text).join('');
+const extract=blocks=>(blocks||[]).map(b=>plainRuns(b.runs||b.caption)+' '+extract(b.children)).join(' ');
+const imageCount=blocks=>(blocks||[]).reduce((s,b)=>s+(b.type==='figure'?1:0)+imageCount(b.children),0);
+function inlineView(el,runs){
+ for(const v of runs||[]){
+  if(typeof v==='string'){el.append(document.createTextNode(v));continue}
+  let content=document.createTextNode(v.text);
+  for(const mark of v.marks||[]){
+   const t={strong:'strong',b:'strong',i:'em',em:'em',s:'s',del:'s',u:'u',code:'code'}[mark];
+   const tag=typeof t==='string'?node(t):node('span','ink-'+mark);tag.append(content);content=tag;
+  }
+  el.append(content)
+ }
+}
+function renderArticle(w){
+ const box=$('#article');box.replaceChildren();box.hidden=!w.blocks?.length;
+ dialog.classList.toggle('reading',!box.hidden);if(box.hidden)return;
+ let count=0;
+ function draw(parent,blocks){
+  for(const b of blocks){
+   if(b.type==='figure'){
+    if(!/^media\/[a-f0-9]{16}-\d+\.(?:png|jpg|webp|gif|avif)$/.test(b.src)&&!safeLink(b.src))continue;
+    const fig=node('figure'),img=node('img'),caption=plainRuns(b.caption),link=node('a');
+    count++;link.href=b.src;link.target='_blank';link.rel='noreferrer noopener';link.className='photo';
+    link.setAttribute('aria-label',(caption||'이미지 '+count)+' 원본 크기로 보기');
+    img.referrerPolicy='no-referrer';img.decoding='async';img.alt=caption||w.title+' · 이미지 '+count;
+    if(count>1)img.loading='lazy';
+    img.addEventListener('error',()=>{link.replaceChildren(node('span','unavailable','이미지를 불러오지 못했습니다. 원본 열기 ↗'))},{once:true});
+    img.src=b.src;link.append(img);fig.append(link);
+    if(caption){const c=node('figcaption');inlineView(c,b.caption);fig.append(c)}
+    parent.append(fig);continue
+   }
+   const tag={p:'p',h1:'h3',h2:'h3',h3:'h4',h4:'h5',space:'div',quote:'blockquote',ul:'ul',ol:'ol',li:'li',column:'div',columns:'div',callout:'aside',todo:'p',hr:'hr'}[b.type];
+   if(typeof tag!=='string')continue;
+   const el=node(tag,'part '+b.type);
+   if(b.type==='space')el.setAttribute('aria-hidden','true');
+   if(b.type==='column')el.style.flexGrow=String(b.ratio||1);
+   if(b.runs)inlineView(el,b.runs);
+   if(b.children)draw(el,b.children);
+   parent.append(el)
+  }
+ }
+ const first=w.blocks[0];
+ const sameTitle=/^h[1-4]$/.test(first?.type)&&plainRuns(first.runs).trim()===w.title.trim();
+ draw(box,sameTitle?w.blocks.slice(1):w.blocks);
+}
+const edition=document.querySelector('#works').dataset;
+const localStamp=value=>{const d=new Date(value);return Number.isNaN(+d)?'—':new Intl.DateTimeFormat('ko-KR',{timeZone:'Asia/Seoul',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',second:'2-digit',hourCycle:'h23'}).format(d)};
+const monitor=$('#check');
+const checked=()=>$('#checkTime').textContent=localStamp(Date.now());
+let refreshing=false;
+function renderCheck(){
+ const works=data.filter(x=>x.blocks?.length);
+ $('#checkSummary').textContent='작업 '+data.length+'건  ·  원문 '+works.length+'건  ·  이미지 '+works.reduce((s,w)=>s+imageCount(w.blocks),0)+'장';
+ $('#editionTime').textContent=localStamp(edition.updated);
+ $('#checkList').replaceChildren(...data.slice().sort(newest).map(w=>{
+  const line=button('checkRow',()=>showWork(w));line.append(span(w.title),span(w.blocks?.length?'원문 · 이미지 '+imageCount(w.blocks)+'장':'작업 정보'),span('↗','dot'));return line;
+ }));
+ if(!data.length)$('#checkList').append(node('p','empty','공개한 작업이 없습니다.'));
+ checked();
+}
+async function refreshEdition(){
+ if(refreshing||monitor.hidden||document.hidden||!edition.version)return;
+ refreshing=true;$('#refresh').disabled=true;
+ try{
+  const r=await fetch('./edition.json?check='+Date.now(),{cache:'no-store',credentials:'omit'});
+  if(!r.ok)throw Error();
+  const update=await r.json();
+  if(!/^[a-f0-9]{40}$/.test(update.version))throw Error();
+  if(update.version!==edition.version){
+   if(dialog.open){$('#monitorNote').textContent='새 발행본이 있습니다. 글을 닫고 다시 확인해 주세요.';return}
+   location.reload();return
+  }
+  checked();$('#monitorNote').textContent='30초마다 공개 사이트의 변경을 확인합니다.';
+ }catch{$('#monitorNote').textContent='발행 상태를 확인하지 못했습니다. 잠시 후 다시 확인해 주세요.'}
+ finally{refreshing=false;$('#refresh').disabled=false}
+}
+$('#refresh').onclick=refreshEdition;
+if(edition.version){
+ setInterval(refreshEdition,30000);
+ document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshEdition()});
+}else{$('#refresh').hidden=true;$('#monitorNote').textContent='이 화면은 고정된 시안입니다.'}
 function displayWork(w){
+  renderArticle(w);
   document.title=w.title+' — 오영진 / OH YOUNGJIN';
   $('#worktitle').textContent=w.title;
   $('#meta').textContent=[w.type,w.year].filter(Boolean).join('  /  ');
@@ -293,9 +444,10 @@ function navigate(force=false){
  for(const v of modes)$('#'+v).hidden=v!==page;
  for(const a of all('nav a')){if(a.dataset.view===page)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')}
  if(last!==page){if(last==='home')fold(false);scrollTo(0,0);if(page!=='index')reset()}
+ if(page==='check'&&last!==page)renderCheck();
  if(page==='index'&&(last!==page||force===true||!dialog.open))render();
  const w=byid(id);if(w)displayWork(w);else if(dialog.open){dialog.close();if(returnFocus?.isConnected)returnFocus.focus({preventScroll:true})}
- document.title=(w?w.title+' — ':page==='index'?'전체 목록 — ':page==='about'?'소개 — ':page==='links'?'연결 링크 — ':'행간 — ')+'오영진 / OH YOUNGJIN';
+ document.title=(w?w.title+' — ':page==='index'?'전체 목록 — ':page==='about'?'소개 — ':page==='links'?'연결 링크 — ':page==='check'?'발행 확인 — ':'행간 — ')+'오영진 / OH YOUNGJIN';
  document.dispatchEvent(new Event('archivechange'));
 }
 const stage=$('#stage'),pulls=all('.pull'),lines=all('#words .line'),passage=$('#passage');
@@ -406,7 +558,7 @@ for(const v of uniq(data.map(w=>w.type)).sort((a,b)=>a.localeCompare(b,'ko')))ty
 for(const v of uniq(data.map(w=>w.year)).sort((a,b)=>b-a))year.add(new Option(v,v));
 function reset(){q.value='';type.value='';year.value='';sort.value='new';tag=''}
 function render(){
-  const s=q.value.trim().normalize().toLowerCase(), list=data.filter(w=>(!type.value||type.value===w.type)&&(!year.value||Number(year.value)===w.year)&&(!s||[w.title,w.org,w.desc,w.body,w.type,w.category,...w.tags].join(' ').normalize().toLowerCase().includes(s)));
+  const s=q.value.trim().normalize().toLowerCase(), list=data.filter(w=>(!type.value||type.value===w.type)&&(!year.value||Number(year.value)===w.year)&&(!s||[w.title,w.org,w.desc,w.body,extract(w.blocks),w.type,w.category,...w.tags].join(' ').normalize().toLowerCase().includes(s)));
   const shown=list.filter(w=>!tag||w.tags.includes(tag));
   shown.sort(sort.value==='name'?(a,b)=>a.title.localeCompare(b.title,'ko'):sort.value==='old'?(a,b)=>(a.year||9999)-(b.year||9999)||newest(a,b):newest);
   $('#count').textContent=(tag?'#'+tag+'  ·  ':'')+shown.length+'건';
