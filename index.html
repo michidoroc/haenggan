@@ -95,6 +95,9 @@ select{padding-right:26px;height:100%;appearance:none;min-width:100%;outline:non
 .aboutgrid{display:grid;grid-template-columns:40% 54%;gap:6%;border-top:1px solid var(--rule);padding-top:clamp(40px,9vh,112px)}
 .myname{font-size:clamp(3rem,6.8vw,7.5rem)}.roles{margin-top:22px;color:var(--dim)}.essay p{font-size:clamp(1.15rem,1.85vw,1.85rem);line-height:1.8;letter-spacing:-.045em;margin-bottom:1.12em}
 .extlinks{gap:26px;flex-wrap:wrap;margin:42px 0 30px}
+#editionLabel{display:flex;align-items:center;gap:.95rem;font-size:.87rem;color:var(--acid);margin:2.25rem 0 0}
+#editionLabel::after{content:'';height:1px;background:var(--rule);flex:1}
+#editionLabel:not([hidden])+#article{margin-top:1.35rem}
 .extlinks>*{font-size:1rem;color:var(--acid);border-bottom:1px solid;padding:0 0 3px}.extlinks>*:hover{color:white}
 dialog{background:#101210;border:1px solid #525a50;border-top:2px solid var(--acid);color:var(--ink);margin:auto;width:min(680px,94vw);max-height:88svh;overscroll-behavior:contain;padding:0 clamp(20px,4vw,48px) 30px}
 dialog::backdrop{background:#000b;backdrop-filter:blur(8px)}
@@ -271,8 +274,10 @@ dialog.reading{width:min(94vw,912px);padding-inline:clamp(22px,6.3vw,90px);paddi
   <div class="dhead"><span class="latin">OH YOUNGJIN</span><button id="close" aria-label="닫기"><span class="cross"></span></button></div>
   <div class="dbody">
     <div id="meta"></div><h2 id="worktitle"></h2><p id="org"></p>
-    <p id="desc"></p><p id="more"></p><article id="article" aria-labelledby="worktitle" hidden></article><div id="tags"></div>
-    <div class="extlinks"><a id="outside" target="_blank" rel="noreferrer">관련 자료 열기</a><a id="publicNote" target="_blank" rel="noreferrer" hidden>노션에서 읽기</a><button id="copy">주소 복사</button></div>
+    <p id="desc"></p><p id="more"></p>
+    <p id="editionLabel" hidden>행간 수록본</p>
+    <article id="article" aria-labelledby="worktitle" hidden></article><div id="tags"></div>
+    <div class="extlinks"><button id="copy">이 글 주소 복사</button><a id="outside" target="_blank" rel="noreferrer" hidden>관련 자료 열기 ↗</a><a id="publicNote" target="_blank" rel="noreferrer" hidden>노션 공개본 읽기 ↗</a></div>
     <div id="related"></div>
   </div>
 </dialog>
@@ -420,14 +425,16 @@ function displayWork(w){
   $('#meta').textContent=[w.type,w.year].filter(Boolean).join('  /  ');
   for(const [sel,v] of [['#org',w.org],['#desc',w.desc],['#more',w.body]]){$(sel).textContent=paragraph(v);$(sel).hidden=!v}
   const link=$('#outside');link.hidden=!safeLink(w.url);link.removeAttribute('href');if(!link.hidden)link.href=w.url;
-  link.textContent=w.type==='글'?'원문 읽기':'관련 자료 열기';
+  link.textContent=w.type==='글'?'외부 게재본 읽기 ↗':'관련 자료 열기 ↗';
+  link.title=link.hidden?'':new URL(w.url).hostname.replace(/^www\./,'');
   const note=$('#publicNote');note.hidden=!safeLink(w.note)||w.note===w.url;note.removeAttribute('href');if(!note.hidden)note.href=w.note;
-  if(!note.hidden&&!link.hidden)link.textContent='게재처에서 읽기';
+  $('#editionLabel').hidden=!w.blocks?.length||(link.hidden&&note.hidden);
   $('#tags').replaceChildren(...w.tags.map(t=>{let b=button('',()=>{reset();tag=t;closeToIndex()});b.textContent='#'+t;return b}));
   const r=$('#related');r.replaceChildren();
   const near=data.filter(x=>x.id!==w.id).map(x=>({x,n:x.tags.filter(t=>w.tags.includes(t)).length})).filter(o=>o.n).sort((a,b)=>b.n-a.n||newest(a.x,b.x)).slice(0,3);
   if(near.length){const h=document.createElement('h3');h.textContent='이어지는 작업';r.append(h,...near.map(o=>workLink(o.x,true)))}
-  $('#copy').textContent='주소 복사';$('#copy').hidden=location.protocol==='file:';
+  const copy=$('#copy');copy.textContent=w.type==='글'?'이 글 주소 복사':'작업 주소 복사';copy.hidden=location.protocol==='file:';
+  copy.dataset.href=new URL('#index/'+encodeURIComponent(w.id),location.href).href;
   if(!dialog.open)dialog.showModal();dialog.scrollTop=0;$('#close').focus({preventScroll:true});document.dispatchEvent(new Event('visibilitychange'));
 }
 function closeToIndex(){history.replaceState(null,'','#index');navigate(true);window.scrollTo(0,0);q.focus({preventScroll:true})}
@@ -437,7 +444,7 @@ function dismiss(){
 }
 $('#close').onclick=dismiss;dialog.addEventListener('cancel',e=>{e.preventDefault();dismiss()});
 dialog.addEventListener('click',e=>{if(e.target===dialog){const a=dialog.getBoundingClientRect();if(e.clientX<a.left||e.clientX>a.right||e.clientY<a.top||e.clientY>a.bottom)dismiss()}});
-$('#copy').onclick=async()=>{try{await navigator.clipboard.writeText(location.href);$('#copy').textContent='복사했습니다'}catch{window.prompt('주소를 복사하세요',location.href)}};
+$('#copy').onclick=async()=>{const copy=$('#copy'),href=copy.dataset.href;if(!href)return;try{await navigator.clipboard.writeText(href);if(copy.dataset.href===href)copy.textContent='복사했습니다'}catch{window.prompt('주소를 복사하세요',href)}};
 function navigate(force=false){
  const [target,id]=location.hash.slice(1).split('/'),last=page;
  page=modes.includes(target)?target:'home';
