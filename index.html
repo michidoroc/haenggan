@@ -51,13 +51,13 @@ nav a[aria-current]:before{content:'';width:6px;height:6px;background:var(--acid
 .pull:hover .plus,.pull[aria-expanded=true] .plus,.pull:focus-visible .plus{background:var(--acid);color:var(--bg);border-color:var(--acid)}
 .pull[aria-expanded=true] .plus{rotate:45deg}
 .pull:hover i,.pull[aria-expanded=true] i{background:repeating-linear-gradient(90deg,#a3ef3b 0 5px,transparent 5px 8px)}
-#passage{position:absolute;z-index:4;left:50%;top:50%;transform:translate(-50%,-50%);width:min(43%,750px);display:flex;flex-direction:column;max-height:52%;background:var(--bg);animation:arrive .32s ease}
+#passage{position:absolute;z-index:4;left:50%;top:50%;transform:translate(-50%,-50%);width:min(39%,680px,var(--pair-room,100%));box-shadow:0 0 0 9px var(--bg);display:flex;flex-direction:column;max-height:52%;background:var(--bg);animation:arrive .32s ease}
 @keyframes arrive{from{opacity:0;transform:translate(-50%,-44%)}to{opacity:1;transform:translate(-50%,-50%)}}
 #pairworks{overflow:auto;overscroll-behavior:contain;scrollbar-color:var(--rule) var(--bg);scrollbar-width:thin}
 .panelhead{display:flex;justify-content:space-between;align-items:center;color:var(--acid);padding:6px 0 12px}
 .panelhead h2{font-weight:600;line-height:1.4;font-size:clamp(1.16rem,1.65vw,2rem);letter-spacing:-.065em}
 #fold{display:flex;align-items:center;justify-content:center;width:44px;height:44px;flex:none}
-#fold .cross{width:29px}#fold:hover{opacity:.7}
+#fold .cross{width:29px;height:29px}#fold:hover{opacity:.7}
 .opened #art{opacity:0;transform:scale(.75);pointer-events:none}
 .opened .line:not(.lit){color:#434640}.opened .line:not(.lit) .dot{background:#434640}
 .direct{display:block;border-top:1px solid var(--rule);padding:24px 0}
@@ -130,14 +130,14 @@ footer{justify-content:center;align-items:flex-start;flex-direction:column;paddi
 .destination .latin{font-size:.9rem;color:var(--dim)}
 .destination .dot{font-size:1.7rem;transition:transform .25s}
 .destination:hover .dot{transform:rotate(90deg)}
-@media(max-width:900px){#passage{width:48%}}
+@media(max-width:900px){#passage{width:min(40%,var(--pair-room,100%))}}
 @media(max-width:720px),(max-aspect-ratio:5/6){
  #stage{min-height:max(435px,calc(100svh - var(--head) - var(--foot)))}
  .line{font-size:clamp(26px,min(8.6vw,8.8svh),86px);letter-spacing:-.098em}
  #makes{left:15.7%;top:86%}#teaches{left:80.5%;top:86%}#writes{top:12%}
  #art{inset:18% 11% 21%}#loom{touch-action:pan-y}
  .pull{gap:8px;height:47px}.plus{width:30px}
- #passage{width:96%;max-height:58%;top:48%;box-shadow:0 0 0 8px var(--bg)}
+ #passage{width:90%;max-height:58%;top:48%;box-shadow:0 0 0 8px var(--bg)}
  .opened .pull:not(:nth-child(2)){visibility:hidden}
  #pairworks .mini{font-size:1rem;padding:10px 0}
  .panelhead{padding:0 0 5px}
@@ -476,6 +476,10 @@ function align(){
   [b.x+b.w/2+edge,b.y,c.x-c.w/2-edge,c.y],
   [a.x+a.w/2+edge,a.y+a.h*.13,c.x+c.w*.19,c.y-c.h*.55-pd]
  ];
+ // Keep the centered panel clear of both side controls, including their touch targets.
+ const near=Math.min(...[points[0],points[2]].map(([x,,end])=>Math.abs(x+end-origin.width)));
+ const control=Math.max(44,pulls[0].querySelector('.plus').offsetWidth);
+ passage.style.setProperty('--pair-room',Math.floor(near-control-36)+'px');
  pulls.forEach((button,i)=>{
   const [x,y,l,m]=points[i],angle=Math.atan2(m-y,l-x);
   button.style.setProperty('--angle',angle+'rad');
