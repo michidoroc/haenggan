@@ -1,0 +1,503 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f6f0">
+<title>논리적 글쓰기 | 수업의 네 장면 · 서울과학기술대학교 융합교양학부</title>
+<meta name="description" content="‘하얀 물건’과 ‘우리 집 냉장고 속 하얀 물건’ 중 어느 쪽이 더 많이 떠오르나요? 연애에 대해 쓰고 싶다면 일단 연애편지 한 장을 책상 위에 올려놓습니다. 종이를 접은 자리, 우표값, 보내지 못한 사정에서 출발해 나와 상관없어 보이던 사회의 문제까지 써 봅니다.">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:type" content="website">
+<meta property="og:title" content="논리적 글쓰기 | 수업의 네 장면 — 2026년 2학기">
+<meta property="og:description" content="‘하얀 물건’과 ‘우리 집 냉장고 속 하얀 물건’ 중 어느 쪽이 더 많이 떠오르나요? 연애에 대해 쓰고 싶다면 일단 연애편지 한 장을 책상 위에 올려놓습니다. 종이를 접은 자리, 우표값, 보내지 못한 사정에서 출발해 나와 상관없어 보이던 사회의 문제까지 써 봅니다.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' fill='%23ffcd42'/%3E%3Cpath d='M6 10L15 6V26L6 30ZM20 10L29 6V26L20 30Z'/%3E%3C/svg%3E">
+<style>
+*{box-sizing:border-box}
+:root{--paper:#f7f6f0;--ink:#151511;--soft:#504f48;--hair:#cccac0;--mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace}
+html{color:var(--ink);background:var(--paper);scroll-padding-top:24px;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Noto Sans CJK KR","Malgun Gothic",sans-serif;font-size:17px;line-height:1.74;letter-spacing:-.029em;word-break:keep-all;overflow-wrap:anywhere;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4,p,ul,ol,li,dl,dt,dd{margin:0;padding:0}
+h1,h2,h3,h4{font-weight:750;line-height:1.28;letter-spacing:-.055em}
+button,a,summary{color:inherit;-webkit-tap-highlight-color:transparent}
+a{text-decoration:none}
+button,summary{cursor:pointer;font:inherit;letter-spacing:inherit}
+button{appearance:none;border:0;background:none;padding:0}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid #3232ce;outline-offset:5px}
+::selection{background:#1b1b18;color:white}
+.skip{position:fixed;left:12px;top:-140px;padding:10px 18px;background:var(--ink);color:white;z-index:9}
+.skip:focus{top:12px}
+.icon,.mark{flex:none;vertical-align:middle;display:block}
+.icon{width:1.1em;height:1.1em}
+.wrap{width:min(91%,1352px);margin-inline:auto}
+.mono,.tagnum{font-family:var(--mono);font-variant-numeric:tabular-nums;letter-spacing:-.04em}
+.mast,.brand,.subjects,.subjects a,.foot,.footlinks,.foot a,.semester,.facts,.bookmeta,.booktitle,.jump,.jump>div,.jump button,.gallery,.again,.tasktop,.weektools,.flip,.flip a{display:flex;align-items:center}
+.mast,.foot,.bookmeta,.booktitle,.jump,.gallery,.tasktop,.weektools,.flip{justify-content:space-between}
+.mast{border-bottom:2px solid var(--ink);min-height:83px;gap:16px}
+.brand{gap:13px;font-size:20px;font-weight:750;letter-spacing:-.058em;line-height:1.3}
+.brand b{border-left:1px solid #a9a89f;margin-left:11px;padding-left:15px;font-size:.88em;font-weight:540}
+.term{font-size:16px;font-weight:650;letter-spacing:-.035em;font-variant-numeric:tabular-nums}
+.masttitle{display:flex;align-items:end;justify-content:space-between;gap:35px;padding:clamp(50px,5.6vw,90px) 0 clamp(38px,4.4vw,66px)}
+.masttitle h1{font-size:clamp(60px,6.4vw,100px);font-weight:800;line-height:1.1;letter-spacing:-.084em;margin-left:-.045em}
+.masttitle p{font-size:clamp(16px,1.3vw,20px);letter-spacing:-.034em;line-height:1.65;padding:0 0 2px}
+.covers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(18px,1.65vw,28px)}
+.book{display:flex;flex-direction:column;min-width:0}
+.art{position:relative;isolation:isolate;overflow:hidden;background:var(--color);aspect-ratio:1/1.11;color:var(--ink)}
+.art .diagram{position:absolute;inset:0;width:94%;height:82%;margin:auto;transition:transform .43s cubic-bezier(.2,.65,.35,1)}
+.tagnum,.tagword,.cross,.barcode{position:absolute;z-index:1}
+.tagnum,.tagword{top:5%;line-height:1}
+.tagnum{left:5.7%;font-size:clamp(22px,1.85vw,28px);font-weight:600;letter-spacing:-.065em}
+.tagword{right:6%;font-size:14px;letter-spacing:-.05em;font-weight:740}
+.cross{bottom:5%;left:6%;width:13px;height:13px}
+.cross:before,.cross:after{content:"";position:absolute;inset:0;margin:auto;width:13px;height:1.6px;background:currentColor}
+.cross:after{transform:rotate(90deg)}
+.barcode{height:11px;width:39px;bottom:5%;right:6%;background:repeating-linear-gradient(109deg,transparent 0 2px,currentColor 2px 4px)}
+.booktitle{gap:5px;margin:21px 0 5px}
+.booktitle h2{font-size:clamp(21px,1.88vw,29px);letter-spacing:-.068em}
+.booktitle .icon{width:1.33em;height:1.33em;transition:transform .22s}
+.teacher{font-size:15px;color:var(--soft);font-weight:570}
+.abstract{line-height:1.64;font-size:16px;margin:15px 0 24px;letter-spacing:-.025em;text-wrap:pretty}
+.bookmeta{border-top:1px solid var(--ink);font-size:13px;font-weight:550;padding-top:11px;margin-top:auto}
+.bookmeta .mono{font-size:13px;color:var(--soft)}
+.indexnote{display:grid;grid-template-columns:1fr 3fr;gap:2vw;border-top:1px solid var(--hair);padding:26px 0 40px;margin-top:clamp(54px,6vw,88px);font-size:15px}
+.indexnote p{color:var(--soft);max-width:750px}
+.foot{border-top:2px solid var(--ink);gap:15px;font-size:14px;padding:24px 0 33px;font-weight:600}
+.footlinks{gap:32px}
+.foot a{gap:5px}
+.foot .icon{width:15px;height:15px}
+.foot span{font-weight:480;margin-left:4px}
+.detail .wrap{max-width:1200px}
+.subjects{gap:clamp(19px,2.5vw,38px);font-size:15px;font-weight:550}
+.subjects a{position:relative;gap:7px;padding:10px 0}
+.subjects a[aria-current]{font-weight:750}
+.subjects a[aria-current]:after{content:"";position:absolute;bottom:4px;left:0;right:0;height:2px;background:var(--ink)}
+.subjects i{width:10px;height:10px;background:var(--dot);display:block;border-radius:50%}
+.opener{display:grid;grid-template-columns:1.61fr 1fr;gap:6%;align-items:center;padding:clamp(40px,4.2vw,65px) 0}
+.lead{min-width:0}
+.semester{color:var(--soft);font-size:15px;font-weight:550;gap:13px}
+.semester span+span:before{content:"/";margin-right:13px;color:#88877f}
+.lead h1{font-size:clamp(46px,5.35vw,72px);line-height:1.17;letter-spacing:-.083em;margin:19px 0 12px -.04em;font-weight:800}
+.prof{font-size:20px;font-weight:600;letter-spacing:-.045em}
+.leadtext{max-width:620px;margin:clamp(32px,4vw,56px) 0 36px;color:#373731;font-size:clamp(17px,1.39vw,19px)}
+.query{font-family:"Iowan Old Style","Noto Serif KR","Noto Serif CJK KR","Nanum Myeongjo","Batang","AppleMyungjo",serif;font-size:clamp(23px,2.12vw,31px);line-height:1.5;letter-spacing:-.055em;font-weight:650;margin-bottom:15px;color:var(--ink);text-wrap:balance}
+.facts{font-weight:550;gap:13px;font-size:14px;line-height:1.2}
+.facts span+span{border-left:1px solid #adaba1;padding-left:13px}
+.exercise{background:var(--color);padding:0}
+.exercise .art{aspect-ratio:1.23}
+.exercise .diagram{height:91%;width:82%}
+.task{padding:0 6% 22px}
+.tasktop{border-top:1.5px solid;gap:15px;padding:14px 0 7px;font-size:15px;letter-spacing:-.04em}
+.task p{min-height:3.15em;line-height:1.57;font-size:16px;font-weight:510}
+.again{gap:6px;border:1px solid;padding:4px 11px;font-size:13px;font-weight:650;line-height:1.5;border-radius:23px}
+.again .icon{width:15px;height:15px}
+.jump{border-top:2px solid;border-bottom:1px solid;gap:15px;padding:9px 0;font-size:15px;font-weight:650}
+.jump>div{gap:clamp(16px,2.6vw,38px)}
+.jump a{padding:6px 0}
+.jump button{gap:7px;padding:6px 2px}
+.section{display:grid;grid-template-columns:26% minmax(0,1fr);padding:clamp(46px,5.25vw,78px) 0;gap:3%}
+.section+.section{border-top:1px solid var(--ink)}
+.rail{position:sticky;top:24px;align-self:start}
+.rail h2{font-size:clamp(25px,2.3vw,32px);line-height:1.28}
+.kicker{font-size:15px;color:var(--soft);margin-top:9px}
+.readingcol{max-width:825px}
+.readingcol>p{max-width:48em}
+.readingcol h3{font-size:clamp(23px,2.04vw,28px);margin-bottom:14px}
+.ideals{display:grid;grid-template-columns:1fr 1fr;gap:6%}
+.ideals h3,.apply h3{font-size:19px;display:inline;box-shadow:inset 0 -.42em 0 var(--color);letter-spacing:-.045em}
+.ideals p,.apply p{margin-top:11px}
+.steps{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:26px 24px;margin:32px 0 24px;counter-reset:step}
+.steps li{border-top:1px solid;counter-increment:step;padding-top:14px}
+.steps li:before{content:counter(step,decimal-leading-zero);display:block;font:600 14px/1.5 var(--mono);color:var(--soft);margin-bottom:13px}
+.steps h4{font-size:19px;margin-bottom:8px}
+.steps p,.rows,.reading p{font-size:16px;line-height:1.72}
+.aside,.apply{background:#ebeae2;padding:20px 24px;border-left:4px solid var(--color);font-size:16px}
+.aside strong{display:block;margin-bottom:6px}
+.weektools{align-items:start;gap:20px;margin-bottom:27px}
+.weektools p{color:var(--soft);font-size:16px;max-width:38em}
+.toggleall{white-space:nowrap;border-bottom:1px solid;font-size:14px;font-weight:600}
+.phase+.phase{margin-top:38px}
+.phase h3{font-size:21px;margin:0;padding:13px 0;border-bottom:2px solid;display:flex;align-items:center;gap:14px;letter-spacing:-.048em}
+.phase h3 span{font-weight:650;line-height:1.65;font-size:14px;min-width:71px;text-align:center;background:var(--color);padding:6px 8px;letter-spacing:-.025em}
+details{border-bottom:1px solid var(--hair)}
+summary::-webkit-details-marker{display:none}
+summary::marker{content:""}
+.week summary{list-style:none;display:grid;grid-template-columns:71px 1fr 24px;align-items:center;gap:14px;padding:15px 0;line-height:1.5}
+.week summary span{text-align:center;font:500 14px/1.65 var(--mono);color:var(--soft)}
+.week summary b{font-weight:630}
+.week summary i{justify-self:center;width:15px;height:15px;position:relative}
+.week summary i:before,.week summary i:after{content:"";position:absolute;inset:0;margin:auto;background:currentColor;width:15px;height:1.6px}
+.week summary i:after{transform:rotate(90deg)}
+.week[open] summary i:after{display:none}
+.week p{padding:0 40px 19px 85px;font-size:16px;line-height:1.73;color:var(--soft)}
+.rows{margin-top:27px;border-top:1px solid var(--ink)}
+.rows>div{display:grid;grid-template-columns:24% 1fr;gap:16px;padding:16px 0;border-bottom:1px solid var(--hair)}
+.rows dt,.grades dt{font-weight:650}
+.readingcol .gradehead{font-size:19px;margin:42px 0 15px}
+.grades{display:flex;gap:18px;flex-wrap:wrap}
+.grades>div{flex:1 0 auto;position:relative;border-top:5px solid #dfded6;padding-top:12px}
+.grades>div:before{content:"";position:absolute;top:-5px;left:0;width:var(--amount);height:5px;background:var(--color)}
+.grades dt{font-size:15px}
+.grades dd{font-family:var(--mono);font-size:32px;letter-spacing:-.075em;line-height:1.35;margin-top:3px}
+.grades small{font-size:.67em;margin-left:5px}
+.source,.terms{color:var(--soft);font-size:14px}
+.source{margin-top:18px}
+.other{padding:9px 0;border:none}
+.other summary{font-size:15px;text-decoration:underline;text-underline-offset:4px}
+.other p{font-size:15px;margin-top:10px;color:var(--soft)}
+.gallery{background:var(--color);padding:25px 28px;margin-top:35px;gap:12px}
+.gallery small,.gallery strong,.gallery span{display:block}
+.gallery small{font-weight:620;letter-spacing:-.025em}
+.gallery strong{font-size:clamp(23px,2.2vw,32px);letter-spacing:-.065em;line-height:1.38;margin:12px 0 3px}
+.gallery span{font-size:15px}
+.gallery .icon{width:36px;height:36px;transition:transform .22s}
+.reading{list-style:none;display:grid;gap:18px;margin-bottom:28px}
+.reading li+li{padding-top:18px;border-top:1px solid var(--hair)}
+.reading b{line-height:1.55}
+.reading p{margin-top:4px;color:var(--soft)}
+.terms{margin:0 0 15px}
+.apply{margin-top:24px}
+.apply h3{font-size:17px;box-shadow:none}
+.colophon{border-top:1px solid var(--hair);padding:19px 0 38px;color:var(--soft);font-size:14px}
+.flip{border-top:2px solid var(--ink);padding:30px 0;gap:12px}
+.flip a{gap:18px;font-size:20px;font-weight:690;letter-spacing:-.05em;line-height:1.45}
+.flip a:first-child,.flip a:last-child{width:41%}
+.flip a:nth-child(2){gap:7px;font-size:14px;letter-spacing:-.02em;white-space:nowrap}
+.flip a:last-child{text-align:right;justify-content:end}
+.flip a small{display:block;font-size:13px;font-weight:500;letter-spacing:-.025em;margin-bottom:4px;color:var(--soft)}
+@media(hover:hover){
+.book:hover .diagram{transform:translateY(-2px) scale(1.04)}
+.book:hover .icon,.gallery:hover .icon{transform:translate(3px,-3px)}
+.foot a:hover,.subjects a:hover,.jump a:hover,.jump button:hover,.flip a:hover,.week summary:hover b{text-decoration:underline;text-underline-offset:5px}
+.again:hover{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+}
+@media(max-width:1080px){
+  .shelf .wrap,.detail .wrap{width:92%}
+  .subjects{font-size:14px;gap:19px}
+  .masttitle p{font-size:15px}
+  .booktitle{margin:17px 0 4px}
+  .booktitle h2{font-size:2vw}
+  .booktitle .icon{width:18px;height:18px}
+  .abstract,.teacher{font-size:15px}
+  .opener{gap:4%;grid-template-columns:1.4fr 1fr}
+  .lead h1{font-size:5.35vw}
+  .leadtext{margin:26px 0}
+  .section{grid-template-columns:23% minmax(0,1fr)}
+  .steps{gap:20px}
+}
+@media(max-width:900px){
+  .wrap,.shelf .wrap,.detail .wrap{width:90%}
+  .mast{min-height:73px}
+  .masttitle{align-items:start;flex-direction:column;gap:22px;padding:40px 0}
+  .masttitle p{font-size:17px}
+  .covers{grid-template-columns:repeat(2,minmax(0,1fr));gap:44px 22px}
+  .booktitle h2{font-size:clamp(22px,3.34vw,31px)}
+  .booktitle .icon{width:23px;height:23px}
+  .book .art{aspect-ratio:1}
+  .detail .mast{align-items:start;flex-direction:column;gap:9px;padding:22px 0 12px}
+  .subjects{justify-content:space-between;width:100%;gap:10px 13px;font-size:15px}
+  .lead h1{font-size:5.45vw}
+  .opener{grid-template-columns:1.28fr 1fr;gap:4%}
+  .leadtext{font-size:16px}
+  .semester,.facts{font-size:13px;gap:9px}
+  .facts span+span{padding-left:9px}
+  .prof{font-size:17px}
+  .query{font-size:21px}
+  .task p{font-size:15px;min-height:4.71em}
+  .tasktop{font-size:14px;gap:5px}
+  .section{display:block}
+  .rail{position:static;display:flex;align-items:baseline;gap:14px;margin-bottom:25px}
+  .rail h2{font-size:28px}
+  .kicker{margin:0;font-size:14px}
+  .jump{font-size:14px}
+  .jump>div{gap:18px}
+}
+@media(max-width:710px){
+  body{font-size:16px}
+  .opener{grid-template-columns:100%;padding:34px 0 26px;gap:29px}
+  .lead h1{font-size:clamp(33px,8.9vw,55px);margin:14px 0 10px}
+  .leadtext{margin:22px 0}
+  .query{font-size:clamp(22px,4.7vw,25px);margin-bottom:12px}
+  .exercise{display:grid;grid-template-columns:43% 1fr;align-items:center}
+  .exercise .art{aspect-ratio:1/1.07}
+  .exercise .diagram{height:80%;width:93%}
+  .task{padding:16px 18px 16px 8px}
+  .tasktop{border:none;padding:0 0 9px;flex-wrap:wrap}
+  .task p{min-height:4.7em}
+  .exercise .tagnum{font-size:17px}
+  .exercise .tagword{font-size:12px}
+  .exercise .cross,.exercise .barcode{display:none}
+  .shelf .brand{align-items:center}
+  .brand{font-size:18px;gap:10px}
+  .brand b{font-size:13px;display:block;padding:0;margin:3px 0 0;border:none}
+  .term{font-size:14px}
+  .mark{width:33px}
+  .subjects{display:grid;grid-template-columns:auto auto;justify-content:start;gap:2px 27px;font-size:14px}
+  .subjects a{padding:5px 0;width:max-content}
+  .subjects a[aria-current]:after{bottom:1px}
+  .subjects a i{width:9px;height:9px}
+  .detail .mast{gap:13px;padding:18px 0 13px}
+  .masttitle h1{font-size:clamp(42px,9vw,58px)}
+  .masttitle p{font-size:16px;line-height:1.6}
+  .masttitle{padding:36px 0 31px;gap:15px}
+  .book .art{aspect-ratio:1/1.09}
+  .booktitle h2{font-size:clamp(17px,3.55vw,24px)}
+  .booktitle .icon{width:17px;height:17px}
+  .teacher{font-size:14px}
+  .abstract{font-size:14px;margin:12px 0 18px}
+  .indexnote{grid-template-columns:1fr;gap:7px}
+  .foot{flex-wrap:wrap;padding:20px 0 28px;font-size:13px}
+  .footlinks{gap:16px}
+  .jump{flex-wrap:wrap;gap:0 18px;font-size:14px;padding:10px 0}
+  .jump>div{display:contents}
+  .jump a,.jump button{padding:5px 0}
+  .section{padding:36px 0}
+  .ideals{grid-template-columns:1fr;gap:23px}
+  .rail{margin-bottom:19px}
+  .rail h2{font-size:25px}
+  .readingcol h3{font-size:21px}
+  .ideals h3,.apply h3{font-size:17px}
+  .ideals p,.apply p{margin-top:7px}
+  .steps{grid-template-columns:1fr;gap:16px;margin:22px 0}
+  .steps li{padding:14px 0 0;display:grid;grid-template-columns:26px 1fr;gap:5px 10px}
+  .steps li:before{grid-row:1/3;margin:0}
+  .steps h4{font-size:17px;margin:0}
+  .steps p{grid-column:2}
+  .aside,.apply{padding:16px 17px}
+  .aside,.apply,.weektools p,.rows,.steps p,.week p,.reading p{font-size:15px}
+  .weektools{margin-bottom:16px;gap:15px;align-items:baseline}
+  .phase h3{font-size:18px;gap:10px}
+  .phase h3 span{min-width:56px;font-size:13px;padding:5px 6px;flex:none}
+  .phase+.phase{margin-top:20px}
+  .week summary{grid-template-columns:45px 1fr 19px;gap:8px;padding:14px 0}
+  .week summary span{text-align:left;font-size:13px}
+  .week p{padding:0 13px 15px 53px}
+  .rows>div{grid-template-columns:1fr;gap:5px;padding:15px 0}
+  .grades{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px 17px}
+  .grades>div{padding-top:7px}
+  .grades dd{font-size:27px}
+  .gallery{padding:19px}
+  .gallery .icon{width:28px;height:28px}
+  .gallery span{font-size:14px}
+  .flip{display:grid;grid-template-columns:1fr auto 1fr;align-items:start;gap:10px;padding:21px 0}
+  .flip a,.flip a:first-child,.flip a:last-child{font-size:15px;gap:8px;width:auto}
+  .flip a:nth-child(2){font-size:12px;align-self:center;flex-direction:column;gap:3px;font-weight:550}
+  .flip .icon{width:17px;height:17px}
+  .flip a small{font-size:12px}
+}
+@media(max-width:540px){
+  .covers{gap:34px 14px}
+  .book .diagram{height:78%;width:90%}
+  .booktitle{margin-top:13px}
+  .booktitle h2{font-size:clamp(16px,4vw,21px);letter-spacing:-.075em}
+  .book .tagnum{font-size:16px}
+  .book .tagword{font-size:11px}
+  .book .cross{transform-origin:left bottom;transform:scale(.66)}
+  .book .barcode{width:23px;height:7px}
+  .booktitle .icon{width:14px;height:14px}
+  .bookmeta{font-size:12px;padding-top:8px}
+  .bookmeta .mono{font-size:11px}
+  .teacher{font-size:13px;letter-spacing:-.055em}
+  .abstract{font-size:14px;line-height:1.55}
+  .indexnote{margin-top:38px}
+  .foot{flex-direction:column;align-items:start;gap:12px}
+  .footlinks{justify-content:space-between;width:100%}
+  .tasktop{display:contents}
+  .tasktop b{font-size:13px;order:0}
+  .task p{font-size:14px;order:1;min-height:0}
+  .task{display:flex;flex-direction:column;align-items:start;gap:6px;padding:13px 16px 13px 9px}
+  .again{font-size:12px;order:2;margin-top:3px;padding:5px 10px}
+  .exercise{grid-template-columns:42% 1fr}
+  .exercise .tagnum,.exercise .tagword{display:none}
+  .exercise .diagram{width:96%;height:93%}
+}
+@media(max-width:389px){
+  .bookmeta .mono{display:none}
+  .booktitle .icon{display:none}
+  .teacher{font-size:12px}
+  .subjects{gap:0 19px;font-size:13px}
+  .facts,.semester{font-size:12px}
+  .flip a,.flip a:first-child,.flip a:last-child{flex-direction:column;align-items:start;font-size:14px}
+  .flip a:last-child{flex-direction:column-reverse;align-items:end}
+  .brand{font-size:16px}.term{font-size:13px}
+}
+@media(max-width:344px){
+  .covers{grid-template-columns:1fr}
+  .booktitle h2{font-size:22px}.booktitle .icon{display:block}
+  .exercise{display:block}.exercise .art{aspect-ratio:1.6}
+  .task{padding:0 17px 16px}
+  .lead h1{font-size:30px}
+  .facts{flex-wrap:wrap}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@media print{
+  @page{margin:15mm 16mm;size:A4}
+  *{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  body,html{background:white;font-size:10pt;line-height:1.52}
+  .wrap,.detail .wrap,.shelf .wrap{width:100%;max-width:none}
+  .subjects,.jump,.toggleall,.again,.flip,.footlinks,.skip,.week summary i{display:none!important}
+  .detail .mast,.mast{display:flex;flex-direction:row;min-height:auto;padding:0 0 8pt}
+  .brand,.term{font-size:11pt}
+  .masttitle{padding:20pt 0;gap:8pt}
+  .masttitle h1{font-size:30pt}
+  .masttitle p,.abstract,.teacher{font-size:10pt}
+  .covers{grid-template-columns:1fr 1fr;gap:15pt}
+  .booktitle{margin:6pt 0 0}
+  .booktitle h2{font-size:14pt}
+  .bookmeta,.bookmeta .mono{font-size:9pt}
+  .book .art{aspect-ratio:1.85}
+  .abstract{margin:4pt 0 7pt}
+  .indexnote{margin-top:14pt;padding:9pt 0;font-size:9pt}
+  .opener{grid-template-columns:1.45fr 1fr;gap:20pt;padding:20pt 0}
+  .lead h1{font-size:27pt;margin:8pt 0}
+  .query{font-size:14pt}
+  .prof{font-size:12pt}
+  .leadtext{font-size:10pt;margin:14pt 0}
+  .task{display:block;padding:0 10pt 10pt}
+  .tasktop,.task p,.semester,.facts,.terms,.source,.colophon{font-size:9pt;min-height:0}
+  .tasktop{padding:4pt 0}
+  .exercise{display:block}
+  .exercise .art{aspect-ratio:1.65}
+  .section{display:block;border-top:1px solid;padding:16pt 0}
+  .rail{position:static;display:block;margin:0 0 12pt;break-after:avoid}
+  .rail h2{font-size:16pt}
+  .kicker{display:none}
+  .ideals{display:grid;grid-template-columns:1fr 1fr;gap:18pt}
+  .ideals h3,.readingcol h3,.steps h4{font-size:12pt;margin-bottom:5pt}
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:10pt;margin:12pt 0}
+  .steps li{display:block;padding:6pt 0 0}
+  .steps li:before{display:none}
+  .steps p,.rows,.weektools p,.week p,.reading p,.aside,.apply,.other p,.other summary{font-size:9.5pt;line-height:1.5}
+  .aside,.apply{padding:7pt 10pt}
+  .phase h3{font-size:12pt;padding:6pt 0;gap:8pt}
+  .phase h3 span{font-size:9pt;min-width:46pt;padding:3pt}
+  .phase+.phase{margin-top:10pt}
+  .week summary{grid-template-columns:34pt 1fr;gap:7pt;padding:5pt 0 3pt}
+  .week summary span{font-size:9pt}
+  .week p{padding:0 0 5pt 41pt}
+  details::details-content{display:block!important;content-visibility:visible!important}
+  .weektools{margin:0}
+  .rows>div{grid-template-columns:22% 1fr;padding:8pt 0}
+  .rows{margin-top:12pt}
+  .readingcol .gradehead{margin:15pt 0 10pt;font-size:12pt}
+  .gallery{margin-top:12pt;padding:12pt}
+  .gallery strong{font-size:15pt}
+  .grades{display:flex}
+  .grades dt,.gallery span,.foot{font-size:9pt}
+  .grades dd{font-size:17pt}
+  .reading{gap:10pt;margin-bottom:10pt}
+  .reading li+li{padding-top:9pt}
+  .foot{padding:8pt 0}
+  #weeks,#work{break-before:page}
+  h2,h3,h4,dt,summary{break-after:avoid}
+  .book,.week,.gallery,.grades,.steps li,.reading li,.apply,.rows>div,.ideals,.exercise,.aside{break-inside:avoid}
+  p{orphans:2;widows:2}
+}
+
+</style>
+</head>
+<body class="detail writing" id="top" style="--color:#ffcd42">
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<div class="wrap"><header class="mast"><a class="brand" href="index.html" aria-label="수업의 네 장면 전체 목록"><svg class="mark" aria-hidden="true" width="42" height="30" viewBox="0 0 42 30"><path d="M1 28V6L9 2V24Z" fill="#ff6947" stroke="#151511" stroke-width="1.3"/><path d="M11 28V6L19 2V24Z" fill="#5178ef" stroke="#151511" stroke-width="1.3"/><path d="M21 28V6L29 2V24Z" fill="#ffcd42" stroke="#151511" stroke-width="1.3"/><path d="M31 28V6L39 2V24Z" fill="#4ace9e" stroke="#151511" stroke-width="1.3"/></svg>수업의 네 장면</a><nav class="subjects" aria-label="과목 바로가기"><a style="--dot:#ff6947" href="ai-art.html"><i></i>인공지능시대의 예술</a><a style="--dot:#5178ef" href="games.html"><i></i>게임과 인문학</a><a style="--dot:#ffcd42" href="writing.html" aria-current="page"><i></i>논리적 글쓰기</a><a style="--dot:#4ace9e" href="creative-thinking.html"><i></i>창의적 사고</a></nav></header><main id="main"><div class="opener">
+  <div class="lead"><p class="semester"><span>서울과학기술대학교</span> <span>2026년 2학기</span></p>
+  <h1>논리적 글쓰기</h1>
+  <p class="prof">오영진</p>
+  <div class="leadtext"><p class="query">‘하얀 물건’과 ‘우리 집 냉장고 속 하얀 물건’ 중 어느 쪽이 더 많이 떠오르나요?</p>
+  <p>연애에 대해 쓰고 싶다면 일단 연애편지 한 장을 책상 위에 올려놓습니다. 종이를 접은 자리, 우표값, 보내지 못한 사정에서 출발해 나와 상관없어 보이던 사회의 문제까지 써 봅니다.</p></div>
+  <p class="facts"><span>교양필수</span><span>3학점</span><span>15주</span><span>교과목 100788</span></p></div>
+  <aside class="exercise" aria-label="짧은 실습">
+    <div class="art" role="img" aria-label="같은 축을 중심으로 여러 겹의 원고가 펼쳐지는 모습">
+    <span class="tagnum">03</span><span class="tagword">퇴고</span>
+    <svg class="diagram" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400"><g transform="translate(200 205) rotate(-66.0) translate(0 14.0)"><path d="M-89.0,-111.0 90.0,-111.0 90.0,124.0 -89.0,124.0Z" fill="#ffcd42" stroke="#13130f" stroke-width="2.2" stroke-linejoin="round"/><path d="M-76.0,110.0 -46.0,110.0" fill="none" stroke="#13130f" stroke-width="1.4" stroke-linejoin="round"/></g><g transform="translate(200 205) rotate(-60.875) translate(0 11.375)"><path d="M-89.0,-111.0 90.0,-111.0 90.0,124.0 -89.0,124.0Z" fill="#ffcd42" stroke="#13130f" stroke-width="2.2" stroke-linejoin="round"/><path d="M-76.0,110.0 -46.0,110.0" fill="none" stroke="#13130f" stroke-width="1.4" stroke-linejoin="round"/></g><g transform="translate(200 205) rotate(-55.75) translate(0 8.75)"><path d="M-89.0,-111.0 90.0,-111.0 90.0,124.0 -89.0,124.0Z" fill="#ffcd42" stroke="#13130f" stroke-width="2.2" stroke-linejoin="round"/><path d="M-76.0,110.0 -46.0,110.0" fill="none" stroke="#13130f" stroke-width="1.4" stroke-linejoin="round"/></g><g transform="translate(200 205) rotate(-50.625) translate(0 6.125)"><path d="M-89.0,-111.0 90.0,-111.0 90.0,124.0 -89.0,124.0Z" fill="#ffcd42" stroke="#13130f" stroke-width="2.2" stroke-linejoin="round"/><path d="M-76.0,110.0 -46.0,110.0" fill="none" stroke="#13130f" stroke-width="1.4" stroke-linejoin="round"/></g><g transform="translate(200 205) rotate(-45.5) translate(0 3.5)"><path d="M-89.0,-111.0 90.0,-111.0 90.0,124.0 -89.0,124.0Z" fill="#ffcd42" stroke="#13130f" stroke-width="2.2" stroke-linejoin="round"/><path d="M-76.0,110.0 -46.0,110.0" fill="none" stroke="#13130f" stroke-width="1.4" stroke-linejoin="round"/></g><g transform="translate(200 205) rotate(-40.375) translate(0 0.875)"><path d="M-89.0,-111.0 90.0,-111.0 90.0,124.0 -89.0,124.0Z" fill="#ffcd42" stroke="#13130f" stroke-width="2.2" stroke-linejoin="round"/><path d="M-76.0,110.0 -46.0,110.0" fill="none" stroke="#13130f" stroke-width="1.4" stroke-linejoin="round"/></g><g transform="translate(200 205) rotate(-35.25) translate(0 -1.75)"><path d="M-89.0,-111.0 90.0,-111.0 90.0,124.0 -89.0,124.0Z" fill="#ffcd42" stroke="#13130f" stroke-width="2.2" stroke-linejoin="round"/><path d="M-76.0,110.0 -46.0,110.0" fill="none" stroke="#13130f" stroke-width="1.4" stroke-linejoin="round"/></g><g transform="translate(200 205) rotate(-30.125) translate(0 -4.375)"><path d="M-89.0,-111.0 90.0,-111.0 90.0,124.0 -89.0,124.0Z" fill="#ffcd42" stroke="#13130f" stroke-width="2.2" stroke-linejoin="round"/><path d="M-76.0,110.0 -46.0,110.0" fill="none" stroke="#13130f" stroke-width="1.4" stroke-linejoin="round"/></g><g transform="translate(200 205) rotate(-25.0) translate(0 -7.0)"><path d="M-89.0,-111.0 90.0,-111.0 90.0,124.0 -89.0,124.0Z" fill="#ffcd42" stroke="#13130f" stroke-width="2.2" stroke-linejoin="round"/><path d="M-76.0,110.0 -46.0,110.0" fill="none" stroke="#13130f" stroke-width="1.4" stroke-linejoin="round"/></g><g transform="translate(200 205) rotate(-19.875) translate(0 -9.625)"><path d="M-89.0,-111.0 90.0,-111.0 90.0,124.0 -89.0,124.0Z" fill="#ffcd42" stroke="#13130f" stroke-width="2.2" stroke-linejoin="round"/><path d="M-76.0,110.0 -46.0,110.0" fill="none" stroke="#13130f" stroke-width="1.4" stroke-linejoin="round"/></g><g transform="translate(200 205) rotate(-14.75) translate(0 -12.25)"><path d="M-89.0,-111.0 90.0,-111.0 90.0,124.0 -89.0,124.0Z" fill="#ffcd42" stroke="#13130f" stroke-width="2.2" stroke-linejoin="round"/><path d="M-76.0,110.0 -46.0,110.0" fill="none" stroke="#13130f" stroke-width="1.4" stroke-linejoin="round"/></g><g transform="translate(200 205) rotate(-9.625) translate(0 -14.875)"><path d="M-89.0,-111.0 90.0,-111.0 90.0,124.0 -89.0,124.0Z" fill="#ffcd42" stroke="#13130f" stroke-width="2.2" stroke-linejoin="round"/><path d="M-76.0,110.0 -46.0,110.0" fill="none" stroke="#13130f" stroke-width="1.4" stroke-linejoin="round"/></g><g transform="translate(200 205) rotate(-4.5) translate(0 -17.5)"><path d="M-89.0,-111.0 90.0,-111.0 90.0,124.0 -89.0,124.0Z" fill="#ffcd42" stroke="#13130f" stroke-width="2.2" stroke-linejoin="round"/><path d="M-76.0,110.0 -46.0,110.0" fill="none" stroke="#13130f" stroke-width="1.4" stroke-linejoin="round"/></g><g transform="translate(200 205) rotate(0.625) translate(0 -20.125)"><path d="M-89.0,-111.0 90.0,-111.0 90.0,124.0 -89.0,124.0Z" fill="#ffcd42" stroke="#13130f" stroke-width="2.2" stroke-linejoin="round"/><path d="M-76.0,110.0 -46.0,110.0" fill="none" stroke="#13130f" stroke-width="1.4" stroke-linejoin="round"/></g><g transform="translate(200 205) rotate(5.75) translate(0 -22.75)"><path d="M-89.0,-111.0 90.0,-111.0 90.0,124.0 -89.0,124.0Z" fill="#ffcd42" stroke="#13130f" stroke-width="2.2" stroke-linejoin="round"/><path d="M-76.0,110.0 -46.0,110.0" fill="none" stroke="#13130f" stroke-width="1.4" stroke-linejoin="round"/></g><g transform="translate(200 205) rotate(10.875) translate(0 -25.375)"><path d="M-89.0,-111.0 90.0,-111.0 90.0,124.0 -89.0,124.0Z" fill="#ffcd42" stroke="#13130f" stroke-width="2.2" stroke-linejoin="round"/><path d="M-76.0,110.0 -46.0,110.0" fill="none" stroke="#13130f" stroke-width="1.4" stroke-linejoin="round"/></g><g transform="translate(200 205) rotate(16.0) translate(0 -28.0)"><path d="M-89.0,-111.0 90.0,-111.0 90.0,124.0 -89.0,124.0Z" fill="#fffdf1" stroke="#13130f" stroke-width="2.2" stroke-linejoin="round"/><path d="M-76.0,110.0 -46.0,110.0" fill="none" stroke="#13130f" stroke-width="1.4" stroke-linejoin="round"/><path d="M-67.0,-84.0 -4.0,-84.0" fill="none" stroke="#13130f" stroke-width="9" stroke-linejoin="round"/><path d="M-66.0,-52.0 64.0,-52.0" fill="none" stroke="#13130f" stroke-width="3" stroke-linejoin="round"/><path d="M-66.0,-40.0 64.0,-40.0" fill="none" stroke="#13130f" stroke-width="3" stroke-linejoin="round"/><path d="M-66.0,-28.0 64.0,-28.0" fill="none" stroke="#13130f" stroke-width="3" stroke-linejoin="round"/><path d="M-66.0,-16.0 18.0,-16.0" fill="none" stroke="#13130f" stroke-width="3" stroke-linejoin="round"/><path d="M-66.0,8.0 64.0,8.0" fill="none" stroke="#13130f" stroke-width="3" stroke-linejoin="round"/><path d="M-66.0,20.0 64.0,20.0" fill="none" stroke="#13130f" stroke-width="3" stroke-linejoin="round"/><path d="M-66.0,32.0 64.0,32.0" fill="none" stroke="#13130f" stroke-width="3" stroke-linejoin="round"/><path d="M-66.0,44.0 64.0,44.0" fill="none" stroke="#13130f" stroke-width="3" stroke-linejoin="round"/><path d="M-66.0,56.0 64.0,56.0" fill="none" stroke="#13130f" stroke-width="3" stroke-linejoin="round"/><path d="M-66.0,68.0 1.0,68.0" fill="none" stroke="#13130f" stroke-width="3" stroke-linejoin="round"/><path d="M-73 -32 C-76 -53 27 -49 52 -42 S44 -25 -31 -32 S-60 -54 68 -41 Q72 -47 82 -56 M-72 51 Q-42 44 4 54 Q18 44 64 53 M13 84 L27 101 L58 71" fill="none" stroke="#f55535" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/></g></svg><span class="cross" aria-hidden="true"></span><span class="barcode" aria-hidden="true"></span></div>
+    <div class="task"><div class="tasktop"><b>미리 해보기</b><button type="button" class="again" data-qs="[[&quot;종이를 한 장 꺼내서 지금 생각나는 하얀 물건을 가능한 한 많이 적어 보세요.&quot;, &quot;범위 좁히기&quot;], [&quot;이번엔 우리 집 냉장고 문을 여세요. 그 안의 하얀 물건만 다시 적어 보세요.&quot;, &quot;한 번 더&quot;], [&quot;그중 누가 사 왔는지 아는 물건을 고르세요. 그 사람이 한 말을 첫 문장에 넣어 봅시다.&quot;, &quot;처음부터&quot;]]" hidden><svg class="icon refresh" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path d="M20 5v6h-6M4 19v-6h6M4.3 8a8.5 8.5 0 0 1 15.6 2M4.1 14a8.5 8.5 0 0 0 15.6 2" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>범위 좁히기</span></button></div>
+    <p id="prompt" aria-live="polite" aria-atomic="true">종이를 한 장 꺼내서 지금 생각나는 하얀 물건을 가능한 한 많이 적어 보세요.</p></div>
+  </aside>
+</div><nav aria-label="본문 차례" class="jump"><div><a href="#intro">수업 소개</a><a href="#scene">실습</a><a href="#weeks">15주 수업</a><a href="#work">과제와 평가</a><a href="#books">읽을거리</a><a href="#feedback">강의평가</a></div><button type="button" class="print" hidden><svg class="icon print" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path d="M6 8V2h12v6M6 17H2V8h20v9h-4M6 13h12v9H6zM17 10.5h2" fill="none" stroke="currentColor" stroke-width="1.8"/></svg> 인쇄</button></nav><section class="section " id="intro" aria-labelledby="intro-head">
+  <div class="rail"><h2 id="intro-head">수업 소개</h2></div>
+  <div class="readingcol"><div class="ideals"><div><h3>교육철학</h3><p>자료를 찾다 보면 처음 하고 싶던 말과 어긋나는 사실이 나옵니다. 논리적 글쓰기에서 가장 반가운 순간입니다. 이 사실을 받아들이려면 내 주장을 어디까지 고쳐야 할까요?</p></div><div><h3>학생에게 바라는 태도</h3><p>미완성인 채로 한 번 보여 주세요. 남의 글에서 이해가 안 된 부분에는 어느 문장과 어느 문장 사이에서 길을 잃었는지 표시해 주세요.</p></div></div></div>
+</section><section class="section " id="scene" aria-labelledby="scene-head">
+  <div class="rail"><h2 id="scene-head">수업 속 실습</h2></div>
+  <div class="readingcol"><h3>지우개가 지운 것들</h3><p>실수를 지우는 물건이 있다는 사실은 우리가 마음 놓고 실수하는 데 어떤 영향을 줄까요? 수업에서 함께 읽은 지우개 글을 바탕으로 사물 하나를 논제로 바꾸는 여섯 단계를 다시 구성했습니다.</p>
+<ol class="steps"><li><h4>사물 고르기</h4><p>지우개 하나를 책상 위에 올려놓습니다. 네 귀퉁이 중 어느 쪽이 가장 많이 닳았나요?</p></li><li><h4>관찰과 기억</h4><p>닳은 모서리를 마지막으로 쓴 장면을 복기합니다. 답을 지웠나요, 풀이를 지웠나요?</p></li><li><h4>정보 모으기</h4><p>종이와 흑연, 지우개의 재료와 작동 원리를 조사합니다. 읽은 자료의 지은이와 쪽수를 함께 적습니다.</p></li><li><h4>모순 찾기</h4><p>실수를 없애는 도구 덕분에 틀려 볼 기회가 늘어난다면 어떨까요? 처음의 질문을 다시 씁니다.</p></li><li><h4>사회로 넓히기</h4><p>지우고 고칠 수 있는 시험지와 수정 흔적이 남는 문서를 비교합니다. 누가 어느 상황에서 고칠 기회를 갖나요?</p></li><li><h4>고쳐 쓰기</h4><p>‘지우개가 있으면 누구나 대담해진다’는 말의 반례를 찾습니다. 주장이 성립하는 조건을 밝히고 처음의 모서리로 돌아옵니다.</p></li></ol><p class="aside">여섯 단계는 원고를 구상하는 순서입니다. 가장 먼저 쓰고 싶은 장면이 있다면 거기서부터 쓰고, 독자가 따라올 순서는 나중에 정합니다.</p></div>
+</section><section class="section " id="weeks" aria-labelledby="weeks-head">
+  <div class="rail"><h2 id="weeks-head">15주 수업</h2><p class="kicker">주차별 주제와 활동</p></div>
+  <div class="readingcol"><div class="weektools"><p>2026년 2학기 수업 흐름을 따라 주마다 해 본 일과 다시 해 볼 만한 연습을 정리했습니다.</p><button class="toggleall" type="button" hidden>모두 펼치기</button></div><div class="phase"><h3><span>1–5주</span>쓸 수 있는 환경을 만들기</h3><details class="week" open><summary><span>01주</span><b>끝까지 쓴 글 한 편</b><i aria-hidden="true"></i></summary><p>좋은 글의 조건을 각자 적습니다. 최근 끝내지 못한 글을 떠올려 쓰기가 어느 대목에서 멎었는지 이야기합니다.</p></details>
+<details class="week"><summary><span>02주</span><b>글쓰기는 어떤 동작인가</b><i aria-hidden="true"></i></summary><p>새기기와 타이핑, 받아쓰기와 생성하기를 비교합니다. 손과 도구가 달라질 때 달라지는 문장을 찾습니다.</p></details>
+<details class="week"><summary><span>03주</span><b>고독을 사용하는 법</b><i aria-hidden="true"></i></summary><p>휴대폰을 열지 않고 음악도 듣지 않은 채 한 시간가량 혼자 걷습니다. 골똘히 생각하려 할수록 끼어드는 소리와 풍경을 기억합니다.</p></details>
+<details class="week"><summary><span>04주</span><b>구체적인 문장의 힘</b><i aria-hidden="true"></i></summary><p>포커스라이터로 산책 경험을 씁니다. 하얀 물건의 목록 두 개를 비교하고 첫 첨삭을 받습니다.</p></details>
+<details class="week"><summary><span>05주</span><b>도서관과 인용</b><i aria-hidden="true"></i></summary><p>서평을 쓸 책을 정하고 도서관에서 자료를 찾습니다. 한 낱말의 어원이 오늘날의 쓰임과 어긋나는 지점에서 글을 시작합니다.</p></details>
+</div><div class="phase"><h3><span>6–10주</span>다른 사람의 문장을 거쳐 가기</h3><details class="week"><summary><span>06주</span><b>참고문헌의 참고문헌</b><i aria-hidden="true"></i></summary><p>책 한 권이 인용한 자료를 직접 찾습니다. 그 자료가 또 어떤 글에 기대는지 한 번 더 거슬러 올라갑니다.</p></details>
+<details class="week"><summary><span>07주</span><b>중간부터 쓰기</b><i aria-hidden="true"></i></summary><p>가장 쓰고 싶은 대목부터 한 단락을 씁니다. 책 여백에 남긴 낙서, 밑줄과 색인을 꺼내 앞뒤에 배치합니다.</p></details>
+<details class="week"><summary><span>08주</span><b>직접 쓴다는 것</b><i aria-hidden="true"></i></summary><p>테드 창의 글을 읽고 생성형 AI 때문에 내 읽기와 쓰기가 달라진 경험을 짧은 글로 씁니다. 중간고사 기간의 대체 활동입니다.</p></details>
+<details class="week"><summary><span>09주</span><b>서평의 첫 문장 네 가지</b><i aria-hidden="true"></i></summary><p>자기 경험, 어원, 고전의 인용, 서평 대상의 핵심 문장으로 각각 시작해 봅니다. 저자의 주장과 맞설 자료를 고릅니다.</p></details>
+<details class="week"><summary><span>10주</span><b>파편으로 생각하기</b><i aria-hidden="true"></i></summary><p>발터 벤야민의 「사유이미지」를 읽고 멀리 떨어진 두 장면을 나란히 놓습니다. 희망자는 서평 초안에 대한 의견을 받습니다.</p></details>
+</div><div class="phase"><h3><span>11–15주</span>한 사물에서 사회로</h3><details class="week"><summary><span>11주</span><b>사물 에세이의 시작</b><i aria-hidden="true"></i></summary><p>사물의 제원, 작동 방식, 제도와 뜻밖의 쓰임을 조사합니다. 정보 하나가 다음 질문을 낳도록 연결합니다.</p></details>
+<details class="week"><summary><span>12주</span><b>개별 면담</b><i aria-hidden="true"></i></summary><p>자료를 모은 원고에서 필자의 생각이 시작되는 문장을 찾습니다. 면담 전후로 문제의식이 어떻게 달라졌는지 적습니다.</p></details>
+<details class="week"><summary><span>13주</span><b>문단의 순서와 리듬</b><i aria-hidden="true"></i></summary><p>서평과 성찰일지를 마무리합니다. 사물 에세이의 긴 문장을 쪼개고 소리 내어 읽으며 어색한 연결을 고칩니다.</p></details>
+<details class="week"><summary><span>14주</span><b>다른 독자 앞에서</b><i aria-hidden="true"></i></summary><p>예시 원고와 자신의 글을 대조합니다. 첨삭에서 받은 질문을 반영해 근거가 약한 대목을 보충하거나 주장의 범위를 줄입니다.</p></details>
+<details class="week"><summary><span>15주</span><b>사물 에세이 완성</b><i aria-hidden="true"></i></summary><p>첫 장면과 결론을 이어 읽고 그 사이에 무엇을 새로 알게 됐는지 살핍니다. 자료 출처와 인용을 점검해 최종 원고를 냅니다.</p></details>
+</div></div>
+</section><section class="section " id="work" aria-labelledby="work-head">
+  <div class="rail"><h2 id="work-head">과제와 평가</h2></div>
+  <div class="readingcol"><h3>서평 한 편과 사물 에세이 한 편</h3><p>서평에서는 남의 문장과 길게 씨름합니다. 사물 에세이에서는 내가 고른 사물을 조사하다가 처음 생각이 뒤집힌 순간을 붙잡습니다. 두 글 모두 조사한 사실과 내 판단이 어떻게 이어지는지 독자가 따라갈 수 있어야 합니다.</p><dl class="rows "><div><dt>독서·서평 활동(RDR)</dt><dd>대상 도서를 읽고 핵심 문장에 대한 자기 견해를 씁니다. 관련 강의 수강, 성찰일지, 서평을 함께 챙깁니다.</dd></div><div><dt>사물 에세이</dt><dd>사물에 관한 정보와 개인의 경험을 엮고, 다른 사람에게도 중요한 질문으로 넓힙니다. 하나의 주장을 지지하는 근거와 그 주장에 어긋나는 사례를 모두 살핍니다.</dd></div><div><dt>마지막 점검</dt><dd>출처를 떼면 내 생각이 얼마나 남나요? ‘그러므로’를 지워도 두 문장의 관계가 읽히나요? 첨삭 뒤에 실제로 고친 부분을 보여줄 수 있나요?</dd></div></dl><h3 class="gradehead">성적 반영 비율</h3><dl class="grades"><div style="--amount:20%"><dt>출석</dt><dd>20<small>%</small></dd></div><div style="--amount:50%"><dt>사물 에세이</dt><dd>50<small>%</small></dd></div><div style="--amount:20%"><dt>독서·서평 활동</dt><dd>20<small>%</small></dd></div><div style="--amount:10%"><dt>쪽글·수업 태도</dt><dd>10<small>%</small></dd></div></dl><p class="source">학교 수업계획서 비율표에 적힌 과제 30%를 수업 공지에 따라 독서·서평 활동 20%와 쪽글·수업 태도 10%로 나눴습니다. 기말 50%는 사물 에세이입니다.</p><a class="gallery" href="https://michidoroc.github.io/write-stech-26-2/"><div><small>2026년 2학기 온라인 전시</small><strong>사물에서 시작하는 글</strong><span>스물일곱 필자 · 여섯 갈래 · 사물 에세이 27편</span></div><svg class="icon ne" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path d="M5 19 19 5M5 5h14v14" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a></div>
+</section><section class="section " id="books" aria-labelledby="books-head">
+  <div class="rail"><h2 id="books-head">읽을거리와 준비</h2></div>
+  <div class="readingcol"><ul class="reading"><li><b>서울과학기술대학교 『논리적 글쓰기』</b><p>주제와 논제, 인용과 문단 구성의 기초를 점검합니다.</p></li><li><b>발터 벤야민, 「사유이미지」</b><p>짧은 장면 하나가 어떻게 긴 사유를 불러오는지 읽습니다.</p></li><li><b>오영진, 「전자오락실 점령한 ‘갤러그 전성시대’」</b><p>게임 한 대를 통해 거리의 풍경과 시대의 변화를 함께 서술하는 방식을 살핍니다.</p></li></ul><p class="aside"><strong>수업 준비</strong> 책에 밑줄을 긋고 메모할 준비를 합니다. AI로 검색어와 반론을 제안받을 수 있습니다. 인용은 원문과 대조하고 문단의 순서와 최종 문장은 스스로 정하고 직접 씁니다.</p></div>
+</section><section class="section " id="feedback" aria-labelledby="feedback-head">
+  <div class="rail"><h2 id="feedback-head">강의평가에서</h2></div>
+  <div class="readingcol"><p class="terms">2025년 2학기 · 2026년 1학기 주관식 응답 일부를 익명으로 요약했습니다.</p><p>계속되는 피드백과 참여 덕분에 글 쓰는 즐거움을 되찾았다는 의견이 있었습니다. 수업 중 갑자기 질문을 받으면 부담이 크다는 의견도 있었습니다.</p><div class="apply"><h3>수업에 참여하는 한 가지 방법</h3><p>바로 대답하기 어려울 때 쓸 수 있는 두 문장을 적어 둡니다. ‘여기까지는 이렇게 읽었습니다.’ ‘이 문장부터는 왜 그렇게 되는지 모르겠습니다.’ 그 메모를 들고 합평을 시작해도 좋습니다.</p></div></div>
+</section><p class="colophon">이 페이지는 2026년 2학기 수업계획서와 진행 기록을 바탕으로 재구성했습니다. 실습의 질문과 예시를 보탰으며, 이후 학기의 과제와 평가 기준은 해당 학기 공지를 따릅니다.</p></main><nav class="flip" aria-label="다른 수업으로 이동">
+<a href="games.html" style="--dot:#5178ef"><svg class="icon lt" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path d="M22 12H2m9-9-9 9 9 9" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span><small>이전 수업</small>게임과 인문학</span></a>
+<a href="index.html"><svg class="icon grid" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>전체 목록</span></a>
+<a href="creative-thinking.html" style="--dot:#4ace9e"><span><small>다음 수업</small>창의적 사고</span><svg class="icon rt" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path d="M2 12h20m-9-9 9 9-9 9" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a></nav><footer class="foot"><div>서울과학기술대학교 <span>융합교양학부</span></div><div class="footlinks"><a href="https://michidoroc.github.io/haenggan/">오영진의 행간 <svg class="icon ne" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path d="M5 19 19 5M5 5h14v14" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a><a href="#top">맨 위로 <svg class="icon up" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path d="M12 22V2m-9 9 9-9 9 9" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a></div></footer></div>
+<script>
+(() => {
+  const weeks = [...document.querySelectorAll('details.week')];
+  const all = document.querySelector('.toggleall');
+  if (all) {
+    all.hidden = false;
+    const sync = () => {
+      all.textContent = weeks.every(w => w.open) ? '모두 접기' : '모두 펼치기';
+    };
+    all.addEventListener('click', () => {
+      const open = weeks.some(w => !w.open);
+      weeks.forEach(w => w.open = open);
+      sync();
+    });
+    weeks.forEach(w => w.addEventListener('toggle', sync));
+    sync();
+  }
+  const message = document.querySelector('#prompt');
+  const button = document.querySelector('.again');
+  if (button && message) {
+    const queue = JSON.parse(button.dataset.qs);
+    let turn = 0;
+    button.hidden = false;
+    button.addEventListener('click', () => {
+      turn = (turn + 1) % queue.length;
+      message.textContent = queue[turn][0];
+      button.querySelector('span').textContent = queue[turn][1];
+      if (!matchMedia('(prefers-reduced-motion: reduce)').matches && message.animate) {
+        message.animate([{opacity:.45,transform:'translateY(3px)'},{opacity:1,transform:'none'}],{duration:215});
+      }
+    });
+  }
+  const printButton = document.querySelector('.print');
+  if (printButton) {
+    printButton.hidden = false;
+    printButton.addEventListener('click', () => window.print());
+    let closed;
+    window.addEventListener('beforeprint', () => {
+      if (closed) return;
+      closed = [...document.querySelectorAll('details:not([open])')];
+      closed.forEach(d => d.open = true);
+    });
+    window.addEventListener('afterprint', () => {
+      if (closed) closed.forEach(d => d.open = false);
+      closed = null;
+    });
+  }
+})();
+
+</script>
+</body>
+</html>
