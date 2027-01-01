@@ -392,6 +392,29 @@ summary::marker{content:""}
   .book,.week,.gallery,.grades,.steps li,.reading li,.apply,.rows>div,.ideals,.exercise,.aside{break-inside:avoid}
   p{orphans:2;widows:2}
 }
+@media screen and (min-width:901px) and (max-height:880px){
+ .mast{min-height:70px}
+ .masttitle{padding:clamp(27px,4.75vh,42px) 0 clamp(27px,4.6vh,41px)}
+ .masttitle h1{font-size:clamp(56px,min(6.3vw,10.2vh),89px)}
+ .book .art{aspect-ratio:1.025}
+ .booktitle{margin-top:16px}
+ .abstract{margin:10px 0 16px}
+ .opener{padding:clamp(30px,5.1vh,43px) 0}
+ .exercise .art{aspect-ratio:1.38}
+ .leadtext{margin:32px 0 29px}
+}
+@media screen and (min-width:901px) and (max-height:660px){
+ .book .art{aspect-ratio:1.21}
+ .booktitle{margin-top:12px}
+ .masttitle{padding:22px 0 24px}
+}
+.info{margin-top:21px;border-top:1px solid var(--hair);padding-top:15px}
+.info summary{display:flex;align-items:center;gap:9px;line-height:1.6}
+.info summary:after{content:'＋';font-size:16px;font-weight:600}
+.info[open] summary:after{content:'−'}
+.info summary{text-decoration:none;font-weight:650}
+.info p b{color:var(--ink);margin-right:.45em}
+@media print{.info summary:after{display:none}.info{margin-top:9pt;padding-top:9pt}.info p{font-size:9pt}}
 
 </style>
 </head>

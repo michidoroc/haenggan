@@ -392,6 +392,29 @@ summary::marker{content:""}
   .book,.week,.gallery,.grades,.steps li,.reading li,.apply,.rows>div,.ideals,.exercise,.aside{break-inside:avoid}
   p{orphans:2;widows:2}
 }
+@media screen and (min-width:901px) and (max-height:880px){
+ .mast{min-height:70px}
+ .masttitle{padding:clamp(27px,4.75vh,42px) 0 clamp(27px,4.6vh,41px)}
+ .masttitle h1{font-size:clamp(56px,min(6.3vw,10.2vh),89px)}
+ .book .art{aspect-ratio:1.025}
+ .booktitle{margin-top:16px}
+ .abstract{margin:10px 0 16px}
+ .opener{padding:clamp(30px,5.1vh,43px) 0}
+ .exercise .art{aspect-ratio:1.38}
+ .leadtext{margin:32px 0 29px}
+}
+@media screen and (min-width:901px) and (max-height:660px){
+ .book .art{aspect-ratio:1.21}
+ .booktitle{margin-top:12px}
+ .masttitle{padding:22px 0 24px}
+}
+.info{margin-top:21px;border-top:1px solid var(--hair);padding-top:15px}
+.info summary{display:flex;align-items:center;gap:9px;line-height:1.6}
+.info summary:after{content:'＋';font-size:16px;font-weight:600}
+.info[open] summary:after{content:'−'}
+.info summary{text-decoration:none;font-weight:650}
+.info p b{color:var(--ink);margin-right:.45em}
+@media print{.info summary:after{display:none}.info{margin-top:9pt;padding-top:9pt}.info p{font-size:9pt}}
 
 </style>
 </head>
@@ -420,7 +443,7 @@ summary::marker{content:""}
 <ol class="steps"><li><h4>한 장면 쓰기</h4><p>어릴 적 마지막으로 친구 집에 놀러 간 날을 떠올려 봅시다. 언제 어디서 헤어졌는지, 문 앞에 무엇이 놓여 있었는지 씁니다.</p></li><li><h4>선택을 설계하기</h4><p>Twine에서는 적어도 네 번 선택하게 합니다. Bitsy에서는 한 화면의 지형과 물건, 움직임과 대화만으로 그날을 옮깁니다.</p></li><li><h4>자리를 바꿔 보기</h4><p>HTML로 저장해 옆 사람에게 건넵니다. 설명을 참아 보고, 만든 사람이 의도하지 않은 동선이나 선택을 적습니다.</p></li></ol><p class="aside">첫 실습은 종이에 네모 두 개를 그리고 화살표로 이으면 시작할 수 있습니다. 어느 쪽을 골라도 결과가 같다면 그 선택지가 왜 필요한지부터 묻습니다.</p></div>
 </section><section class="section " id="weeks" aria-labelledby="weeks-head">
   <div class="rail"><h2 id="weeks-head">15주 수업</h2><p class="kicker">주차별 주제와 활동</p></div>
-  <div class="readingcol"><div class="weektools"><p>2026년 2학기 수업 흐름을 따라 주마다 해 본 일과 다시 해 볼 만한 연습을 정리했습니다.</p><button class="toggleall" type="button" hidden>모두 펼치기</button></div><div class="phase"><h3><span>1–5주</span>어디까지 갈 수 있나</h3><details class="week" open><summary><span>01주</span><b>나의 플레이 자서전</b><i aria-hidden="true"></i></summary><p>내가 처음 배운 놀이의 규칙 하나를 기억합니다. 그 규칙을 누가 정했고 누가 바꿀 수 있었는지 이야기합니다.</p></details>
+  <div class="readingcol"><div class="weektools"><p>전반에는 내가 지나온 길을 근거로 게임을 비평합니다. 후반에는 규칙 하나를 고쳐 다른 사람의 플레이가 달라지는지 확인합니다.</p><button class="toggleall" type="button" hidden>모두 펼치기</button></div><div class="phase"><h3><span>1–5주</span>어디까지 갈 수 있나</h3><details class="week" open><summary><span>01주</span><b>나의 플레이 자서전</b><i aria-hidden="true"></i></summary><p>내가 처음 배운 놀이의 규칙 하나를 기억합니다. 그 규칙을 누가 정했고 누가 바꿀 수 있었는지 이야기합니다.</p></details>
 <details class="week"><summary><span>02주</span><b>리스본에서 세비야까지</b><i aria-hidden="true"></i></summary><p>〈대항해시대 Ⅱ〉에서 두 항구를 왕복합니다. 물과 식량을 싣는 일부터 항로를 놓친 순간까지 항해일지에 남깁니다.</p></details>
 <details class="week"><summary><span>03주</span><b>줄거리와 규칙이 부딪칠 때</b><i aria-hidden="true"></i></summary><p>〈오브라 딘 호의 귀환〉에서 눈으로 볼 수 있는 것과 손을 대어 바꿀 수 있는 것을 구별합니다. 다른 작품에도 같은 질문을 던집니다.</p></details>
 <details class="week"><summary><span>04주</span><b>재미있었다는 말 다음에</b><i aria-hidden="true"></i></summary><p>점수, 실패, 재시작이 내 감정을 바꾼 한 장면을 복기합니다. 화면에 보인 것과 내 손이 한 일을 따로 적습니다.</p></details>
@@ -441,7 +464,7 @@ summary::marker{content:""}
   <div class="readingcol"><h3>세 가지 기말 작업 중 하나</h3><p>수업계획서의 공동 창작과 시연은 실제 기말 과제에서 세 갈래로 넓어졌습니다. 어느 갈래를 택하든 ‘플레이하는 사람이 지금까지와 다르게 생각하거나 행동하게 되는 지점은 어디인가’에 답해 봅니다.</p><dl class="rows "><div><dt>게임 모딩</dt><dd>수정과 배포가 허용된 공개 코드를 골라 규칙 하나를 바꿉니다. 한 장면만으로도 좋습니다. 실행본과 함께 원본 출처, 바꾼 이유와 과정을 설명서에 남깁니다.</dd></div><div><dt>대체현실게임</dt><dd>현실의 장소와 온라인 단서를 엮습니다. 처음 참여하는 방법, 단서의 순서와 종료 조건을 기획서에 적습니다. 시연 기록을 더할 수 있습니다.</dd></div><div><dt>게임 에세이</dt><dd>개인의 플레이 경험을 구체적으로 묘사한 뒤 공동체, 역사, 노동과 같은 문제로 넓힙니다. 게임을 해 본 적이 적다면 함께 살펴본 작품 한 편에서 출발합니다.</dd></div></dl><h3 class="gradehead">성적 반영 비율</h3><dl class="grades"><div style="--amount:15%"><dt>출석</dt><dd>15<small>%</small></dd></div><div style="--amount:35%"><dt>중간</dt><dd>35<small>%</small></dd></div><div style="--amount:25%"><dt>기말</dt><dd>25<small>%</small></dd></div><div style="--amount:5%"><dt>과제</dt><dd>5<small>%</small></dd></div><div style="--amount:20%"><dt>팀 프로젝트</dt><dd>20<small>%</small></dd></div></dl><p class="source">2026년 2학기 학교 수업계획서의 배점입니다. 수업 중 안내한 배점과 일부 차이가 있습니다.</p><details class="other"><summary>수업 중 안내한 배점 보기</summary><p>수업 진행 페이지에는 출석 20%, 중간 서술 비평 35%, 기말 비평·협업 에세이 25%, 조별 과제 15%, 협업·평소 태도 5%로 기재됐습니다. 위 표는 계획 당시의 비율이며 실제 성적 산출 내역은 이 페이지에서 다루지 않습니다.</p></details><a class="gallery" href="https://michidoroc.github.io/stech-GH-26-2/"><div><small>2026년 2학기 온라인 전시</small><strong>플레이필드</strong><span>게임 23점 · 대체현실게임 4점 · 게임 에세이 7편</span></div><svg class="icon ne" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path d="M5 19 19 5M5 5h14v14" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a></div>
 </section><section class="section " id="books" aria-labelledby="books-head">
   <div class="rail"><h2 id="books-head">읽을거리와 준비</h2></div>
-  <div class="readingcol"><ul class="reading"><li><b>에스펜 올셋, 『사이버텍스트』</b><p>작품 안의 가능한 경로와 한 사람이 실제로 거쳐 간 경로를 구별합니다.</p></li><li><b>Melanie Swalwell, Homebrew Gaming and the Beginnings of Vernacular Digitality</b><p>소비자가 자기 손으로 게임을 만들고 나누던 역사를 읽습니다.</p></li><li><b>오영진, 「플레잉 아트 메소드: 게임의 동사들」</b><p>이야기를 요약하기 전에 플레이어의 동사부터 수집합니다.</p></li></ul><p class="aside"><strong>수업 준비</strong> 고사양 장비나 유료 게임 구매, 코딩 경험은 필수가 아닙니다. 시연 영상이나 무료 데모로도 장면을 분석할 수 있습니다. AI로 코드를 고쳤다면 제안과 실제 변경점을 대조해 두세요.</p></div>
+  <div class="readingcol"><ul class="reading"><li><b>에스펜 올셋, 『사이버텍스트』</b><p>작품 안의 가능한 경로와 한 사람이 실제로 거쳐 간 경로를 구별합니다.</p></li><li><b>Melanie Swalwell, Homebrew Gaming and the Beginnings of Vernacular Digitality</b><p>소비자가 자기 손으로 게임을 만들고 나누던 역사를 읽습니다.</p></li><li><b>오영진, 「플레잉 아트 메소드: 게임의 동사들」</b><p>이야기를 요약하기 전에 플레이어의 동사부터 수집합니다.</p></li></ul><p class="aside"><strong>수업 준비</strong> 고사양 장비나 유료 게임 구매, 코딩 경험은 필수가 아닙니다. 시연 영상이나 무료 데모로도 장면을 분석할 수 있습니다. AI로 코드를 고쳤다면 제안과 실제 변경점을 대조해 두세요.</p><details class="other info"><summary>2026년 2학기 수업 운영과 학습 지원</summary><p><b>시간과 장소</b>3학년 교양선택 · 31001분반 · 수요일 7–9교시 · 어의관 309호</p><p><b>진행 방식</b>강의실 실습에 실시간 온라인 수업, 영상 감상과 가상 현장 탐방을 더했습니다. 플레이 숙련도나 승패는 평가하지 않습니다.</p><p><b>출석과 지원</b>학교 출결 기준에 따라 수업일수의 3분의 2 이상 출석해야 하며 지각 3회는 결석 1회로 계산합니다. 장애로 수업 참여나 과제 수행에 필요한 지원은 담당 교수와 장애학생지원센터에 상담할 수 있습니다.</p></details></div>
 </section><section class="section " id="feedback" aria-labelledby="feedback-head">
   <div class="rail"><h2 id="feedback-head">강의평가에서</h2></div>
   <div class="readingcol"><p class="terms">2025년 1학기 주관식 응답 일부를 익명으로 요약했습니다.</p><p>직접 게임을 만들고 전시를 보면서 게임을 인문학적으로 바라본 점이 좋았다는 의견이 있었습니다. 게임에 익숙하지 않으면 참여하기 어렵고, 그날의 활동을 미리 가늠할 수 있으면 좋겠다는 의견도 있었습니다.</p><div class="apply"><h3>수업에 참여하는 한 가지 방법</h3><p>조작이 낯설면 먼저 관찰을 맡아 보세요. 화면이 시킨 행동, 플레이어가 실제로 한 행동, 그 뒤의 변화만 한 줄씩 적습니다. 다음 판에는 서로 역할을 바꿉니다.</p></div></div>

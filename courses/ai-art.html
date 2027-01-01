@@ -392,6 +392,29 @@ summary::marker{content:""}
   .book,.week,.gallery,.grades,.steps li,.reading li,.apply,.rows>div,.ideals,.exercise,.aside{break-inside:avoid}
   p{orphans:2;widows:2}
 }
+@media screen and (min-width:901px) and (max-height:880px){
+ .mast{min-height:70px}
+ .masttitle{padding:clamp(27px,4.75vh,42px) 0 clamp(27px,4.6vh,41px)}
+ .masttitle h1{font-size:clamp(56px,min(6.3vw,10.2vh),89px)}
+ .book .art{aspect-ratio:1.025}
+ .booktitle{margin-top:16px}
+ .abstract{margin:10px 0 16px}
+ .opener{padding:clamp(30px,5.1vh,43px) 0}
+ .exercise .art{aspect-ratio:1.38}
+ .leadtext{margin:32px 0 29px}
+}
+@media screen and (min-width:901px) and (max-height:660px){
+ .book .art{aspect-ratio:1.21}
+ .booktitle{margin-top:12px}
+ .masttitle{padding:22px 0 24px}
+}
+.info{margin-top:21px;border-top:1px solid var(--hair);padding-top:15px}
+.info summary{display:flex;align-items:center;gap:9px;line-height:1.6}
+.info summary:after{content:'＋';font-size:16px;font-weight:600}
+.info[open] summary:after{content:'−'}
+.info summary{text-decoration:none;font-weight:650}
+.info p b{color:var(--ink);margin-right:.45em}
+@media print{.info summary:after{display:none}.info{margin-top:9pt;padding-top:9pt}.info p{font-size:9pt}}
 
 </style>
 </head>
@@ -420,7 +443,7 @@ summary::marker{content:""}
 <ol class="steps"><li><h4>오직 인간</h4><p>자기 손으로 전부 씁니다. 두 문장을 잇기 위해 처음 떠올린 사건은 무엇이었나요?</p></li><li><h4>기계와 함께</h4><p>사람이 뼈대를 짜고 기계에 세부 묘사를 청합니다. 마음에 드는 구절을 어디에 옮겨 놓았나요?</p></li><li><h4>기계만으로</h4><p>한 가지 프롬프트로 여러 번 생성해 한 편을 고릅니다. 그 한 편을 고르는 순간 누가 작가가 되었나요?</p></li></ol><p class="aside">세 원고를 나란히 두고 읽어 보세요. 문체로 작가를 맞혀 본 뒤, 실제 작업 기록을 펼쳐 짐작이 빗나간 자리를 찾아봅니다.</p></div>
 </section><section class="section " id="weeks" aria-labelledby="weeks-head">
   <div class="rail"><h2 id="weeks-head">15주 수업</h2><p class="kicker">주차별 주제와 활동</p></div>
-  <div class="readingcol"><div class="weektools"><p>2026년 2학기 수업 흐름을 따라 주마다 해 본 일과 다시 해 볼 만한 연습을 정리했습니다.</p><button class="toggleall" type="button" hidden>모두 펼치기</button></div><div class="phase"><h3><span>1–5주</span>말이 계산될 때</h3><details class="week" open><summary><span>01주</span><b>나는 AI를 어디서 만났나</b><i aria-hidden="true"></i></summary><p>최근 기계의 도움을 받아 만든 것 하나를 떠올리고 내가 맡았던 일을 적습니다.</p></details>
+  <div class="readingcol"><div class="weektools"><p>시와 이미지에서 보간의 원리를 살펴봅니다. 그다음에는 직접 만든 장치에서 어떤 선택을 사람이 하고 어떤 선택을 기계에 맡길지 정합니다.</p><button class="toggleall" type="button" hidden>모두 펼치기</button></div><div class="phase"><h3><span>1–5주</span>말이 계산될 때</h3><details class="week" open><summary><span>01주</span><b>나는 AI를 어디서 만났나</b><i aria-hidden="true"></i></summary><p>최근 기계의 도움을 받아 만든 것 하나를 떠올리고 내가 맡았던 일을 적습니다.</p></details>
 <details class="week"><summary><span>02주</span><b>아홉 낱말로 시 쓰기</b><i aria-hidden="true"></i></summary><p>바다, 포스터, 의자, 케이크, 히피펌, 노트북, 달, 쥐덫, 가발. 같은 낱말을 쓴 사람과 기계의 시에서 뜻이 가장 멀리 움직인 행을 짚습니다.</p></details>
 <details class="week"><summary><span>03주</span><b>사진술과 프롬프토그래피</b><i aria-hidden="true"></i></summary><p>빛으로 찍은 사진과 말로 생성한 이미지를 나란히 놓고 기계의 시선이 새로 드러낸 것을 찾습니다.</p></details>
 <details class="week"><summary><span>04주</span><b>명언을 합성해도 될까</b><i aria-hidden="true"></i></summary><p>베이컨과 노자의 문장을 섞어 봅니다. 각 원전에서 온 생각과 두 문장 사이에서 새로 생긴 주장을 구별합니다.</p></details>
@@ -441,7 +464,7 @@ summary::marker{content:""}
   <div class="readingcol"><h3>자기 생각을 움직이는 장치</h3><p>가령 글을 쓸 때 첫 문장만 계속 고치는 사람이 있습니다. 첫 문장을 잠시 감추고 중간부터 쓰게 하는 화면을 만든다면 어떨까요? 지난 학기에는 각자 실제로 쓸 도구를 설계하고 AI와 코드를 고쳐 작동하는 웹 장치로 만들었습니다.</p><dl class="rows "><div><dt>중간</dt><dd>실험을 근거로 쓴 비평문과 프롬프트, 출력, 수정 기록을 함께 냅니다.</dd></div><div><dt>기말</dt><dd>직접 읽은 글과 감상한 영상에 대한 응답, 장치의 공개 주소, 의도와 제작 과정을 담은 제품 설명서를 묶습니다.</dd></div><div><dt>검토할 점</dt><dd>개념이 정확한가요? 도구를 쓴 사람이 내 예상과 다르게 행동한 순간을 포착했나요? 무엇을 채택하고 폐기했는지 설명할 수 있나요?</dd></div></dl><h3 class="gradehead">성적 반영 비율</h3><dl class="grades"><div style="--amount:20%"><dt>출석·참여</dt><dd>20<small>%</small></dd></div><div style="--amount:35%"><dt>중간 비평</dt><dd>35<small>%</small></dd></div><div style="--amount:45%"><dt>기말 창작·서술</dt><dd>45<small>%</small></dd></div></dl><p class="source">2026년 2학기 수업계획서와 수업 공지 기준입니다.</p></div>
 </section><section class="section " id="books" aria-labelledby="books-head">
   <div class="rail"><h2 id="books-head">읽을거리와 준비</h2></div>
-  <div class="readingcol"><ul class="reading"><li><b>테드 창, 「ChatGPT Is a Blurry JPEG of the Web」</b><p>압축과 손실의 비유로 생성된 문장을 읽습니다.</p></li><li><b>에밀리 벤더 외, 「On the Dangers of Stochastic Parrots」</b><p>문장의 유창함과 이해를 구별할 근거를 찾습니다.</p></li><li><b>켄 리우, 「사랑의 알고리듬」</b><p>줄거리를 요약하기 전에 유난히 걸린 문장부터 기록합니다.</p></li></ul><p class="aside"><strong>수업 준비</strong> 노트북이나 모바일 기기와 이어폰을 준비합니다. 개인 유료 구독은 필수가 아닙니다. 모델명, 사용일, 입력과 수정 이력을 남기고 타인의 얼굴과 사적인 기억을 허락 없이 입력하지 않습니다.</p></div>
+  <div class="readingcol"><ul class="reading"><li><b>테드 창, 「ChatGPT Is a Blurry JPEG of the Web」</b><p>압축과 손실의 비유로 생성된 문장을 읽습니다.</p></li><li><b>에밀리 벤더 외, 「On the Dangers of Stochastic Parrots」</b><p>문장의 유창함과 이해를 구별할 근거를 찾습니다.</p></li><li><b>켄 리우, 「사랑의 알고리듬」</b><p>줄거리를 요약하기 전에 유난히 걸린 문장부터 기록합니다.</p></li></ul><p class="aside"><strong>수업 준비</strong> 노트북이나 모바일 기기와 이어폰을 준비합니다. 개인 유료 구독은 필수가 아닙니다. 모델명, 사용일, 입력과 수정 이력을 남기고 타인의 얼굴과 사적인 기억을 허락 없이 입력하지 않습니다.</p><details class="other info"><summary>2026년 2학기 수업 운영과 학습 지원</summary><p><b>시간과 장소</b>3학년 교양선택 · 31001분반 · 수요일 1–3교시 · 어의관 309호</p><p><b>진행 방식</b>강의와 창작 실습을 병행했습니다. 온라인 작업 기록을 동료와 공유하고 교외 특강에서 논의를 이어 갔습니다.</p><p><b>출석과 지원</b>학교 출결 기준에 따라 수업일수의 3분의 2 이상 출석해야 하며 지각 3회는 결석 1회로 계산합니다. 장애로 수업 참여나 과제 수행에 필요한 지원은 담당 교수와 장애학생지원센터에 상담할 수 있습니다.</p></details></div>
 </section><section class="section " id="feedback" aria-labelledby="feedback-head">
   <div class="rail"><h2 id="feedback-head">강의평가에서</h2></div>
   <div class="readingcol"><p class="terms">2025년 1학기 · 2026년 1학기 주관식 응답 일부를 익명으로 요약했습니다.</p><p>다양한 방식으로 AI를 써 보고 동시에 비판적으로 바라볼 수 있었다는 의견이 있었습니다. 활동이 많아 정리가 어렵고, 다른 사람이 그 결과를 낸 이유까지 들어 볼 시간이 짧았다는 지적도 있었습니다.</p><div class="apply"><h3>수업에 참여하는 한 가지 방법</h3><p>동료의 결과물을 보며 ‘무엇을 입력했나요?’에 이어 ‘어떤 답을 왜 버렸나요?’까지 물어보세요. 자기 실험도 처음의 질문, 버린 답, 남긴 이유 세 줄로 정리해 봅니다.</p></div></div>
